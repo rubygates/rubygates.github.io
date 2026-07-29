@@ -318,12 +318,15 @@ main li {
   margin: 0.75rem 0 1.5rem;
 }
 
+/* max-width/max-height with auto sizing keeps portrait images from being
+   letterboxed inside a full-width box — they simply centre instead. */
 .proj-figure img {
   display: block;
-  width: 100%;
+  width: auto;
   height: auto;
+  max-width: 100%;
   max-height: 420px;
-  object-fit: contain;
+  margin: 0 auto;
   border: 1px solid var(--rg-mist);
   border-radius: 10px;
   background: #fff;

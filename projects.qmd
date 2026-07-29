@@ -61,7 +61,7 @@ How funding structure shapes wildfire mitigation, comparing Marin and Santa Clar
 
 ### Vegetation optical depth to distinguish land use in Southeast Asian peatlands
 
-*ESS 224 / CEE 260D · with Esther Filipek and Amelia Hawkins*
+*ESS 224 / CEE 260D · Winter 2026 · with Esther Filipek and Amelia Hawkins*
 
 Southeast Asia holds roughly 25 Mha of tropical peatland storing on the order of 70 Gt of carbon, and by 2015 only about 6% of it remained undisturbed. Monitoring that conversion is genuinely hard: persistent cloud cover, dense canopies, and thinning optical datasets. Microwave remote sensing sees through cloud, so the question we asked was how well vegetation optical depth — a microwave-derived measure of canopy water content and structure — separates intact peat swamp forest from drained and converted land.
 
@@ -77,7 +77,7 @@ This is the closest of my coursework to my current research, and it's where the 
 
 ### Carbon trade-offs of oil palm expansion: Nigeria and Indonesia
 
-*ESS 333: Counting Carbon for Climate Action · with Alexis Joy Viloria*
+*ESS 333: Counting Carbon for Climate Action · Fall 2025 · with Alexis Joy Viloria*
 
 Indonesia produces 58% of the world's palm oil. Nigeria held 40% of the market
 through the 1960s and is now trying to expand sevenfold. The two countries are
