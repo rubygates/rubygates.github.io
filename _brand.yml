@@ -5,11 +5,15 @@ color:
   palette:
     garnet: "#9B1B30"
     ember: "#C4384F"
+    # sky is the navbar blue; deepsky is the same hue darkened so link text
+    # clears WCAG AA on the light background (sky alone is only ~2.6:1).
+    sky: "#7AA2C4"
+    deepsky: "#38648A"
     ink: "#1B1B1F"
     slate: "#5C5C68"
     parchment: "#FCFBF9"
     mist: "#E9E4DD"
-  primary: garnet
+  primary: deepsky
   secondary: slate
   foreground: ink
   background: parchment
@@ -30,4 +34,4 @@ typography:
     family: Fraunces
     weight: 600
   link:
-    color: garnet
+    color: deepsky

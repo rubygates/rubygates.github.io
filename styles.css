@@ -7,6 +7,7 @@
 :root {
   --rg-garnet: #9b1b30;
   --rg-ember: #c4384f;
+  --rg-sky: #7aa2c4;
   --rg-ink: #1b1b1f;
   --rg-slate: #5c5c68;
   --rg-mist: #e9e4dd;
@@ -44,22 +45,55 @@ main li {
 
 /* --- Navbar ---------------------------------------------------- */
 
+/* #7AA2C4 is light enough that white text fails contrast (~2.7:1), so the
+   navbar runs dark-on-blue (~6.4:1) rather than light-on-blue. */
 .navbar {
-  border-bottom: 1px solid var(--rg-mist);
+  background-color: var(--rg-sky) !important;
+  border-bottom: 1px solid rgba(27, 27, 31, 0.12);
 }
 
-.navbar-brand {
+.navbar-brand,
+.navbar-brand:hover,
+.navbar-brand:focus {
+  color: var(--rg-ink) !important;
   font-family: Fraunces, Georgia, serif;
   font-weight: 600;
   letter-spacing: -0.01em;
 }
 
 .navbar .nav-link {
+  color: var(--rg-ink) !important;
   font-size: 0.95rem;
+  opacity: 0.82;
+  transition: opacity 0.12s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .nav-link.active {
+  opacity: 1;
 }
 
 .navbar .nav-link.active {
-  border-bottom: 2px solid var(--rg-garnet);
+  border-bottom: 2px solid var(--rg-ink);
+}
+
+/* Icon links and the search trigger inherit the same ink. */
+.navbar .navbar-nav .nav-link .bi,
+.navbar .quarto-navbar-tools .quarto-navigation-tool,
+.navbar #quarto-search .aa-DetachedSearchButtonIcon,
+.navbar .aa-SubmitIcon {
+  color: var(--rg-ink) !important;
+  fill: var(--rg-ink) !important;
+}
+
+/* Hamburger on small screens. */
+.navbar .navbar-toggler {
+  border-color: rgba(27, 27, 31, 0.25);
+}
+
+.navbar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(27,27,31,0.85)' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
 }
 
 /* --- Landing page --------------------------------------------- */
