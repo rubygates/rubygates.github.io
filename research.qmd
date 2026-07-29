@@ -112,3 +112,9 @@ Breyer, C., Perryman, C.R., Bowen, J.C., **Gates, R.L.**, Giraldo-Sanclemente, W
 
 Erindayanti, Bowen, J.C., Perryman, C.R., Silviani, D., **Gates, R.L.**, Andriyani, Y., Anshari, G.Z., Gusmayanti, E., Hoyt, A.M. *The Effect of Canal Blocks on Physical and Chemical Properties of Canal Waters in Degraded Peatlands.* [Peat-IMPACTS, Yogyakarta, Indonesia. December 2024.]{.pub-venue}
 :::
+
+## Mentions
+
+::: pub-list
+["Making GIS Click: Lessons from a Stanford Classroom"](https://www.esri.com/en-us/lg/industry/education/stories/stanford-professor-teaches-arcgis-pro-with-real-world-labs) [Esri.]{.pub-venue} Interviewed on teaching GIS through real-world labs, and on working with Diana Moanga in Stanford's Earth Systems Program.
+:::
