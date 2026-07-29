@@ -67,7 +67,7 @@ Southeast Asia holds roughly 25 Mha of tropical peatland storing on the order of
 
 This is the closest of my coursework to my current research, and it's where the remote sensing side of that work started.
 
-::: {.proj-figure}
+::: proj-figure
 ![Density of vegetation optical depth by land cover class, 2018-2020](images/projects/vod-peatlands.jpg){fig-alt="Density of vegetation optical depth by land cover class, 2018-2020"}
 :::
 
@@ -79,20 +79,11 @@ This is the closest of my coursework to my current research, and it's where the 
 
 *ESS 333: Counting Carbon for Climate Action · Fall 2025 · with Alexis Joy Viloria*
 
-Indonesia produces 58% of the world's palm oil. Nigeria held 40% of the market
-through the 1960s and is now trying to expand sevenfold. The two countries are
-expanding into completely different land, and that difference decides the carbon
-consequences: Indonesian expansion converts carbon-rich peatlands that store carbon
-on millennial timescales, while Nigerian expansion largely encroaches on tropical
-forest alongside intensification of existing plantations.
+Indonesia produces 58% of the world's palm oil. Nigeria held 40% of the market through the 1960s and is now trying to expand sevenfold. The two countries are expanding into completely different land, and that difference decides the carbon consequences: Indonesian expansion converts carbon-rich peatlands that store carbon on millennial timescales, while Nigerian expansion largely encroaches on tropical forest alongside intensification of existing plantations.
 
-We mapped carbon storage against oil palm production for both countries — combining
-FAO soil organic carbon, Global Forest Watch carbon removal, and SPAM production
-data in ArcGIS, with statistics in R — to get carbon lost per unit of palm oil
-produced. The output is a like-for-like comparison of what expansion actually costs
-in each place.
+We mapped carbon storage against oil palm production for both countries — combining FAO soil organic carbon, Global Forest Watch carbon removal, and SPAM production data in ArcGIS, with statistics in R — to get carbon lost per unit of palm oil produced. The output is a like-for-like comparison of what expansion actually costs in each place.
 
-::: {.proj-figure}
+::: proj-figure
 ![Poster title banner: Carbon Trade-Offs of Oil Palm Expansion](images/projects/oil-palm.jpg){fig-alt="Poster title banner: Carbon Trade-Offs of Oil Palm Expansion"}
 :::
 
@@ -108,14 +99,13 @@ The Eastern San Joaquin Basin covers 3,095 km² and supplies groundwater to near
 
 This report uses airborne electromagnetic (AEM) data — resistivity measured by helicopter survey — to infer sediment type at depth and map where coarse material provides that path. I assessed recharge viability on three metrics: fraction of coarse-dominated material, path length to the water table, and depth to the first no-flow boundary. The northeastern basin and a southward-trailing band came out most viable.
 
-::: {.proj-figure}
+::: proj-figure
 ![Map of recharge potential across the Eastern San Joaquin Basin](images/projects/san-joaquin.jpg){fig-alt="Map of recharge potential across the Eastern San Joaquin Basin"}
 :::
 
 [AEM]{.tag} [Resistivity]{.tag} [Groundwater]{.tag} [Spatial modeling]{.tag}
 
-[Full report [· 40pp · 17MB]{.dl-meta}](projects/san-joaquin-recharge-report.pdf){.dl .dl-doc}
-[Presentation [· 13pp · 47MB]{.dl-meta}](projects/san-joaquin-recharge-presentation.pdf){.dl .dl-slides}
+[Full report [· 40pp · 17MB]{.dl-meta}](projects/san-joaquin-recharge-report.pdf){.dl .dl-doc} [Presentation [· 13pp · 47MB]{.dl-meta}](projects/san-joaquin-recharge-presentation.pdf){.dl .dl-slides}
 
 ### Spatial planning for giga-scale renewables and transmission
 
@@ -125,7 +115,7 @@ A mapping portfolio focused on Barrio Logan and San Diego County, covering CalEn
 
 The framing that stuck with me: siting decisions for giga-scale renewables land on specific communities, and the map you draw determines which ones.
 
-::: {.proj-figure}
+::: proj-figure
 ![Map of environmental health risk in Barrio Logan compared to San Diego County](images/projects/renewables.jpg){fig-alt="Map of environmental health risk in Barrio Logan compared to San Diego County"}
 :::
 
@@ -145,14 +135,13 @@ We asked how that difference drives outcomes. The tax model offers stability and
 
 The accompanying memo recommends Santa Clara implement a parcel tax anyway, with adaptations.
 
-::: {.proj-figure}
+::: proj-figure
 ![Smoke over a ridgeline at sunset](images/projects/wildfire.jpg){fig-alt="Smoke over a ridgeline at sunset"}
 :::
 
 [Policy analysis]{.tag} [Wildfire]{.tag} [Governance]{.tag}
 
-[Presentation [· 20pp · 2.2MB]{.dl-meta}](projects/wildfire-funding-presentation.pdf){.dl .dl-slides}
-[Policy memo [· 6pp · 1.3MB]{.dl-meta}](projects/wildfire-parcel-tax-memo.pdf){.dl .dl-doc}
+[Presentation [· 20pp · 2.2MB]{.dl-meta}](projects/wildfire-funding-presentation.pdf){.dl .dl-slides} [Policy memo [· 6pp · 1.3MB]{.dl-meta}](projects/wildfire-parcel-tax-memo.pdf){.dl .dl-doc}
 
 ### Cultural burning as a response to California's fire season
 
@@ -162,7 +151,7 @@ Forest fires have grown in size and severity over the past two decades, but the 
 
 [Fire ecology]{.tag} [Palaeoclimate]{.tag} [Indigenous stewardship]{.tag}
 
-::: {.proj-figure}
+::: proj-figure
 ![Cultural burning title banner](images/projects/cultural-burning.jpg){fig-alt="Cultural burning title banner"}
 :::
 
@@ -178,7 +167,7 @@ An examination of what prevents Klamath River Indigenous communities from access
 
 Native foods aren't only nutrition here. Fishing, hunting, gathering, basket weaving, medicinal practice, and ceremony are bound up in access to them, so losing that access means losing cultural practice.
 
-::: {.proj-figure}
+::: proj-figure
 ![Klamath River project figure](images/projects/klamath.jpg){fig-alt="Klamath River project figure"}
 :::
 
@@ -192,7 +181,7 @@ Native foods aren't only nutrition here. Fishing, hunting, gathering, basket wea
 
 Pie Ranch works to cultivate a just food system from seed to table through food education, farmer pathways, and regional partnerships. We worked with them on soil health and carbon sequestration — what their management practices were doing to soil carbon, and what would improve it.
 
-::: {.proj-figure}
+::: proj-figure
 ![Pie Ranch soil management figure](images/projects/pie-ranch.jpg){fig-alt="Pie Ranch soil management figure"}
 :::
 
@@ -208,14 +197,13 @@ Pie Ranch works to cultivate a just food system from seed to table through food 
 
 Written during my term in Santiago, Chile. A comparison of the energy mixes of the world's two largest energy consumers, and a companion essay on how two economies of that scale are positioned to respond to climate change.
 
-::: {.proj-figure}
+::: proj-figure
 ![Energy infrastructure](images/projects/us-china-energy.jpg){fig-alt="Energy infrastructure"}
 :::
 
 [Energy policy]{.tag} [Comparative analysis]{.tag}
 
-[Energy matrices [· 9pp]{.dl-meta}](projects/us-china-energy-matrices.pdf){.dl .dl-doc}
-[Climate response [· 7pp]{.dl-meta}](projects/us-china-climate-response.pdf){.dl .dl-doc}
+[Energy matrices [· 9pp]{.dl-meta}](projects/us-china-energy-matrices.pdf){.dl .dl-doc} [Climate response [· 7pp]{.dl-meta}](projects/us-china-climate-response.pdf){.dl .dl-doc}
 
 ### The tangibility of "the cloud"
 
@@ -223,7 +211,7 @@ Written during my term in Santiago, Chile. A comparison of the energy mixes of t
 
 An archaeological read on the materiality of digital data — where "the cloud" physically is, what data storage facilities do to the places that host them, and how that compares to the material remains archaeology usually works from. A different use of the anthropology minor.
 
-::: {.proj-figure}
+::: proj-figure
 ![Data centre infrastructure](images/projects/the-cloud.jpg){fig-alt="Data centre infrastructure"}
 :::
 
