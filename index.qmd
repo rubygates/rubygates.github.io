@@ -1,6 +1,8 @@
 ---
 title: "Ruby Gates"
 subtitle: "Earth systems researcher working on peatland carbon, remote sensing, and land-use change."
+title-block-banner: images/banner-1.jpg
+title-block-banner-color: white
 about:
   template: trestles
   image: images/profile.jpg

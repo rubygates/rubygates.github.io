@@ -11,16 +11,14 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: research.qmd
-        text: Research
-      - href: publications.qmd
-        text: Publications
-      - href: teaching.qmd
-        text: Teaching
-      - href: cv.qmd
-        text: CV
       - href: about.qmd
         text: About
+      - href: research.qmd
+        text: Research
+      - href: projects.qmd
+        text: Projects
+      - href: cv.qmd
+        text: CV
     right:
       - icon: envelope
         href: "mailto:ruby.gates@icloud.com"

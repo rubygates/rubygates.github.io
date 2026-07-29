@@ -12,6 +12,10 @@
 # Quarto also skips underscore-prefixed dirs, so these never reach the site.
 /images/_originals/
 
+# Unredacted CV — contains a phone number and referees' email addresses.
+# Never commit; the published CV must be a redacted export.
+/_private/
+
 # macOS
 .DS_Store
 

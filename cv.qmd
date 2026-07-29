@@ -1,13 +1,14 @@
 ---
 title: "CV"
+subtitle: "Earth systems · peatland biogeochemistry · remote sensing"
 toc: true
 toc-depth: 2
 ---
 
-<!-- Copy CV_RubyGates_2026_condensed.pdf into this folder as cv.pdf, then
-     uncomment the block below to offer it as a download.
+<!-- To offer a PDF download, export a redacted CV (no phone number, no referees)
+     as cv.pdf in this folder, then uncomment:
 ::: {.cv-actions}
-[Download PDF](cv.pdf){.btn .btn-outline-primary .btn-sm}
+[Download CV (PDF)](cv.pdf){.btn .btn-outline-primary download="CV_RubyGates_2026.pdf"}
 :::
 -->
 
@@ -62,16 +63,48 @@ toc-depth: 2
 
 ## Teaching
 
-Teaching assistant at Stanford University for **Advanced GIS** (Winter 2025,
-Winter 2026), **Mitigating Climate Change through Soil Management** (Winter 2025),
-**Introduction to GIS** (Fall 2024), and **Understanding Energy** (Summer 2024).
-Full detail on the [Teaching](teaching.qmd) page.
+::: {.cv-entry}
+### Advanced GIS {.cv-role}
+[Teaching Assistant · Stanford University · Winter 2025, Winter 2026]{.cv-meta}
+
+- Led computer lab instruction and supported advanced spatial analysis projects
+- Mentored students on required GIS course projects
+- Authored original laboratory exercises used in both offerings of the course
+- Held office hours and provided technical support
+:::
+
+::: {.cv-entry}
+### Mitigating Climate Change through Soil Management {.cv-role}
+[Teaching Assistant · Winter 2025]{.cv-meta}
+
+- Designed and wrote homework assignments aligned with course learning objectives
+- Graded coursework and provided individualised feedback
+- Coordinated and supported field-based instructional activities and field trips
+:::
+
+::: {.cv-entry}
+### Introduction to GIS {.cv-role}
+[Teaching Assistant · Fall 2024]{.cv-meta}
+
+- Assisted students in a computer lab setting with spatial analysis workflows
+- Held office hours and supported project development
+:::
+
+::: {.cv-entry}
+### Understanding Energy {.cv-role}
+[Teaching Assistant · Summer 2024]{.cv-meta}
+
+- Authored homework assignments and exam questions
+- Graded assignments and exams
+- Held office hours and supported student learning
+- Assisted with exam administration and field trip logistics
+:::
 
 ## Publications & presentations
 
-One peer-reviewed paper, two manuscripts in preparation (one as first author), and
-three conference presentations including two AGU Fall Meeting posters. See
-[Publications](publications.qmd).
+One peer-reviewed paper in *Limnology and Oceanography Letters*, two manuscripts in
+preparation (one as first author), and three conference presentations including two
+AGU Fall Meeting posters. Full list on the [Research](research.qmd#publications) page.
 
 ## Field & laboratory methods
 

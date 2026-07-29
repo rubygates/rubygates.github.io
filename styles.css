@@ -184,6 +184,70 @@ main li {
   font-size: 0.9rem;
 }
 
+/* --- Project cards ------------------------------------------------ */
+
+.project-grid {
+  row-gap: 1.25rem;
+  margin-top: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.project-grid .card {
+  border: 1px solid var(--rg-mist);
+  border-radius: 10px;
+  background: #fff;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.project-grid .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(27, 27, 31, 0.1);
+}
+
+.project-grid .card h4 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.project-grid .card p {
+  color: var(--rg-slate);
+  font-size: 0.93rem;
+}
+
+/* --- CV document embed --------------------------------------------- */
+
+.cv-embed {
+  width: 100%;
+  height: 85vh;
+  min-height: 500px;
+  margin: 1.5rem 0 1rem;
+  border: 1px solid var(--rg-mist);
+  border-radius: 6px;
+}
+
+/* An iframe PDF viewer is unusable on a phone — offer the download instead. */
+@media (max-width: 767px) {
+  .cv-embed {
+    display: none;
+  }
+}
+
+.cv-embed-fallback {
+  display: none;
+  padding: 1.25rem;
+  border: 1px solid var(--rg-mist);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--rg-slate);
+  font-size: 0.93rem;
+}
+
+@media (max-width: 767px) {
+  .cv-embed-fallback {
+    display: block;
+  }
+}
+
 /* Small pill labels for topic/method tags. */
 .tag {
   display: inline-block;
