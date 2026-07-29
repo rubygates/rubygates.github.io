@@ -311,22 +311,22 @@ main li {
 
 /* --- Project section headers --------------------------------------- */
 
-/* Optional image strip above a project. Drop a file at the path given in
-   the style attribute; sections without one simply have no strip. */
+/* Image above a project. Most of these are slide or figure screenshots, so
+   they are shown whole at their natural aspect rather than cropped to a
+   strip — cropping cuts axis labels and legends off. */
 .proj-figure {
-  height: 200px;
-  margin: 0.25rem 0 1.25rem;
-  border-radius: 10px;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  border: 1px solid var(--rg-mist);
+  margin: 0.75rem 0 1.5rem;
 }
 
-@media (max-width: 575px) {
-  .proj-figure {
-    height: 130px;
-  }
+.proj-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  border: 1px solid var(--rg-mist);
+  border-radius: 10px;
+  background: #fff;
 }
 
 /* --- CV document embed --------------------------------------------- */

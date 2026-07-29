@@ -26,3 +26,6 @@
 # site can rebuild without re-running computations — keep it in version control.
 
 **/*.quarto_ipynb
+
+# Full-resolution project image originals
+/images/_originals/projects/

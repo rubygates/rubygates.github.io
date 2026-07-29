@@ -67,6 +67,10 @@ Southeast Asia holds roughly 25 Mha of tropical peatland storing on the order of
 
 This is the closest of my coursework to my current research, and it's where the remote sensing side of that work started.
 
+::: {.proj-figure}
+![Density of vegetation optical depth by land cover class, 2018-2020](images/projects/vod-peatlands.jpg){fig-alt="Density of vegetation optical depth by land cover class, 2018-2020"}
+:::
+
 [VOD]{.tag} [Microwave remote sensing]{.tag} [Land-use change]{.tag}
 
 [Slides [· 21pp · 3.5MB]{.dl-meta}](projects/vegetation-optical-depth-peatlands.pdf){.dl .dl-slides}
@@ -88,6 +92,10 @@ data in ArcGIS, with statistics in R — to get carbon lost per unit of palm oil
 produced. The output is a like-for-like comparison of what expansion actually costs
 in each place.
 
+::: {.proj-figure}
+![Poster title banner: Carbon Trade-Offs of Oil Palm Expansion](images/projects/oil-palm.jpg){fig-alt="Poster title banner: Carbon Trade-Offs of Oil Palm Expansion"}
+:::
+
 [ArcGIS]{.tag} [R]{.tag} [Soil carbon]{.tag} [Land-use change]{.tag}
 
 [Poster [· 834KB]{.dl-meta}](projects/oil-palm-carbon-poster.pdf){.dl .dl-poster}
@@ -99,6 +107,10 @@ in each place.
 The Eastern San Joaquin Basin covers 3,095 km² and supplies groundwater to nearly 800,000 people, with water levels declining and chloride concentrations rising from sustained overdraft. Managed recharge is one response, but you can't recharge an aquifer if surface water has no path down to it.
 
 This report uses airborne electromagnetic (AEM) data — resistivity measured by helicopter survey — to infer sediment type at depth and map where coarse material provides that path. I assessed recharge viability on three metrics: fraction of coarse-dominated material, path length to the water table, and depth to the first no-flow boundary. The northeastern basin and a southward-trailing band came out most viable.
+
+::: {.proj-figure}
+![Map of recharge potential across the Eastern San Joaquin Basin](images/projects/san-joaquin.jpg){fig-alt="Map of recharge potential across the Eastern San Joaquin Basin"}
+:::
 
 [AEM]{.tag} [Resistivity]{.tag} [Groundwater]{.tag} [Spatial modeling]{.tag}
 
@@ -112,6 +124,10 @@ This report uses airborne electromagnetic (AEM) data — resistivity measured by
 A mapping portfolio focused on Barrio Logan and San Diego County, covering CalEnviroScreen scores, levelized cost of energy for solar development, land-use conflicts across wind ordinances and environmental risk, transmission capacity, fossil gas plant retirement, renewable resources on Native land, and distributed energy.
 
 The framing that stuck with me: siting decisions for giga-scale renewables land on specific communities, and the map you draw determines which ones.
+
+::: {.proj-figure}
+![Map of environmental health risk in Barrio Logan compared to San Diego County](images/projects/renewables.jpg){fig-alt="Map of environmental health risk in Barrio Logan compared to San Diego County"}
+:::
 
 [ArcGIS Pro]{.tag} [CalEnviroScreen]{.tag} [Energy justice]{.tag}
 
@@ -129,6 +145,10 @@ We asked how that difference drives outcomes. The tax model offers stability and
 
 The accompanying memo recommends Santa Clara implement a parcel tax anyway, with adaptations.
 
+::: {.proj-figure}
+![Smoke over a ridgeline at sunset](images/projects/wildfire.jpg){fig-alt="Smoke over a ridgeline at sunset"}
+:::
+
 [Policy analysis]{.tag} [Wildfire]{.tag} [Governance]{.tag}
 
 [Presentation [· 20pp · 2.2MB]{.dl-meta}](projects/wildfire-funding-presentation.pdf){.dl .dl-slides}
@@ -142,6 +162,10 @@ Forest fires have grown in size and severity over the past two decades, but the 
 
 [Fire ecology]{.tag} [Palaeoclimate]{.tag} [Indigenous stewardship]{.tag}
 
+::: {.proj-figure}
+![Cultural burning title banner](images/projects/cultural-burning.jpg){fig-alt="Cultural burning title banner"}
+:::
+
 [Vignette [· 11pp · 2.8MB]{.dl-meta}](projects/cultural-burning.pdf){.dl .dl-slides}
 
 ## Land, food, and environmental justice
@@ -154,6 +178,10 @@ An examination of what prevents Klamath River Indigenous communities from access
 
 Native foods aren't only nutrition here. Fishing, hunting, gathering, basket weaving, medicinal practice, and ceremony are bound up in access to them, so losing that access means losing cultural practice.
 
+::: {.proj-figure}
+![Klamath River project figure](images/projects/klamath.jpg){fig-alt="Klamath River project figure"}
+:::
+
 [Environmental justice]{.tag} [Indigenous rights]{.tag} [Water policy]{.tag}
 
 [Essay [· 18pp · 211KB]{.dl-meta}](projects/klamath-native-foods-essay.pdf){.dl .dl-doc}
@@ -163,6 +191,10 @@ Native foods aren't only nutrition here. Fishing, hunting, gathering, basket wea
 *ESS 155: Soil Science · Spring 2023 · with Jack Volpert, Isa Vila, Jason Swanepoel, and Elias Aceves*
 
 Pie Ranch works to cultivate a just food system from seed to table through food education, farmer pathways, and regional partnerships. We worked with them on soil health and carbon sequestration — what their management practices were doing to soil carbon, and what would improve it.
+
+::: {.proj-figure}
+![Pie Ranch soil management figure](images/projects/pie-ranch.jpg){fig-alt="Pie Ranch soil management figure"}
+:::
 
 [Soil science]{.tag} [Carbon sequestration]{.tag} [Agriculture]{.tag}
 
@@ -176,6 +208,10 @@ Pie Ranch works to cultivate a just food system from seed to table through food 
 
 Written during my term in Santiago, Chile. A comparison of the energy mixes of the world's two largest energy consumers, and a companion essay on how two economies of that scale are positioned to respond to climate change.
 
+::: {.proj-figure}
+![Energy infrastructure](images/projects/us-china-energy.jpg){fig-alt="Energy infrastructure"}
+:::
+
 [Energy policy]{.tag} [Comparative analysis]{.tag}
 
 [Energy matrices [· 9pp]{.dl-meta}](projects/us-china-energy-matrices.pdf){.dl .dl-doc}
@@ -186,6 +222,10 @@ Written during my term in Santiago, Chile. A comparison of the energy mixes of t
 *ARCHLGY 144 · Spring 2024*
 
 An archaeological read on the materiality of digital data — where "the cloud" physically is, what data storage facilities do to the places that host them, and how that compares to the material remains archaeology usually works from. A different use of the anthropology minor.
+
+::: {.proj-figure}
+![Data centre infrastructure](images/projects/the-cloud.jpg){fig-alt="Data centre infrastructure"}
+:::
 
 [Archaeology]{.tag} [Materiality]{.tag} [Infrastructure]{.tag}
 
