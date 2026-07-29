@@ -1,0 +1,131 @@
+---
+title: "CV"
+toc: true
+toc-depth: 2
+---
+
+<!-- Copy CV_RubyGates_2026_condensed.pdf into this folder as cv.pdf, then
+     uncomment the block below to offer it as a download.
+::: {.cv-actions}
+[Download PDF](cv.pdf){.btn .btn-outline-primary .btn-sm}
+:::
+-->
+
+## Education
+
+::: {.cv-entry}
+### M.S., Civil & Environmental Engineering {.cv-role}
+[Stanford University · Department of Civil & Environmental Engineering]{.cv-meta}
+:::
+
+::: {.cv-entry}
+### B.S., Earth Systems — Minor in Anthropology {.cv-role}
+[Stanford University · Doerr School of Sustainability]{.cv-meta}
+
+- Research across three departments; 2.5+ years in a biogeochemistry laboratory
+- Notation in Science Communication (NSC), Program in Writing and Rhetoric
+- Member, Scope 3 Emissions Working Group
+- International studies program, Santiago, Chile
+- Collaborated with 5+ community organisations through academic and extracurricular research
+- Captain, Women's Ultimate Frisbee — competed at national level
+:::
+
+## Academic & research experience
+
+::: {.cv-entry}
+### Research Assistant {.cv-role}
+[Stanford Doerr School of Sustainability · Winter 2024 – present]{.cv-meta}
+
+- Quantifying carbon emissions from Indonesian peatlands using soil, porewater, and gas flux measurements
+- Conducting spatial analysis of land-use gradients and land-use change impacts on carbon–climate feedbacks
+- Integrating field, laboratory, and remote sensing datasets to assess spatiotemporal carbon dynamics
+- Preparing figures, written analyses, and draft manuscripts for scientific publication
+:::
+
+::: {.cv-entry}
+### Research Assistant {.cv-role}
+[Stanford School of Engineering · Winter 2024 – Spring 2024]{.cv-meta}
+
+- Developed spatial datasets for a study on tap water distrust in marginalised communities
+- Conducted multilingual participant onboarding and community-engaged research
+- Performed data cleaning, QA/QC, and documentation
+:::
+
+::: {.cv-entry}
+### Environmental Justice & Communications Intern {.cv-role}
+[Nuestra Casa · Fall 2022 – Spring 2023]{.cv-meta}
+
+- Developed environmental justice–focused media using GIS, academic research, and expert interviews
+- Translated scientific findings for English- and Spanish-speaking community members
+- Increased community engagement through accessible science communication
+:::
+
+## Teaching
+
+Teaching assistant at Stanford University for **Advanced GIS** (Winter 2025,
+Winter 2026), **Mitigating Climate Change through Soil Management** (Winter 2025),
+**Introduction to GIS** (Fall 2024), and **Understanding Energy** (Summer 2024).
+Full detail on the [Teaching](teaching.qmd) page.
+
+## Publications & presentations
+
+One peer-reviewed paper, two manuscripts in preparation (one as first author), and
+three conference presentations including two AGU Fall Meeting posters. See
+[Publications](publications.qmd).
+
+## Field & laboratory methods
+
+::: {.grid .methods-grid}
+
+::: {.g-col-12 .g-col-md-4}
+### Field
+
+- Soil coring
+- Porewater sampling
+- LI-COR gas flux measurements
+- Water level logger deployment
+- Site characterisation and assessment
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### Laboratory
+
+- Loss on ignition (LOI)
+- Picarro isotope analysis
+- Dissolved organic carbon (DOC) analysis
+- Elemental analyser operation
+- Mass spectrophotometer
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### Spatial & computational
+
+- ArcGIS Pro
+- Google Earth Engine
+- ArcPy automation
+- R — spatial analysis, statistics, visualisation
+- InSAR, Landsat, and multi-sensor satellite datasets
+:::
+
+:::
+
+## Honors & awards
+
+- Dean's Award — Stanford Doerr School of Sustainability
+- Reese Rollins Community Scholarship recipient
+- Valedictorian, Ridgeview High School
+- Student Body President
+- 1st Place, Broadcast Journalism — State Future Business Leaders Competition
+
+## Certifications & languages
+
+| | |
+|---|---|
+| **Certifications** | Wilderness First Responder, Sierra Rescue (valid through December 2028) · CPR and First Aid (valid through December 2027) |
+| **Languages** | English (native) · Spanish (proficient) · American Sign Language (basic) |
+
+: {tbl-colwidths="[22,78]"}
+
+## References
+
+Available on request — please [get in touch](mailto:ruby.gates@icloud.com).

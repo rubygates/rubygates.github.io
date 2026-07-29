@@ -1,0 +1,108 @@
+---
+title: "Research"
+subtitle: "Carbon, water, and land-use change in tropical wetland systems"
+title-block-banner: images/banner-costarica2025-17.jpg
+title-block-banner-color: white
+toc: true
+toc-depth: 2
+---
+
+Tropical peatlands hold roughly a fifth of the world's soil carbon in about three
+percent of its land area. When they are drained — for oil palm, for timber, for
+aquaculture — that carbon starts moving. My research asks how much is moving,
+through which pathways, and how far a measurement at one site can be trusted to
+describe the landscape around it.
+
+## Peatland subsidence from space
+
+*First-author work, manuscript in preparation*
+
+Drained peat compacts and oxidises, and the ground surface drops. That subsidence
+is a useful proxy for carbon loss, but ground-based measurements are sparse and
+hard to scale. I use InSAR — interferometric synthetic aperture radar — to measure
+surface deformation across Southeast Asian peatlands at satellite scale, and to
+characterise how variable subsidence is *within* a landscape rather than just
+between land-use classes.
+
+[InSAR]{.tag} [Google Earth Engine]{.tag} [Remote sensing]{.tag}
+
+::: {.callout-note appearance="simple"}
+Presented as a poster at AGU Fall Meeting, December 2025. See
+[Publications](publications.qmd).
+:::
+
+## Methane from peatland drainage canals
+
+Drainage canals are the plumbing of a converted peatland, and they are also an
+emissions pathway that plot-scale flux measurements miss entirely. This work
+constrains how canal methane emissions vary over time and identifies the pathways
+— diffusion, ebullition, degassing — that carry carbon out of the system.
+
+Fieldwork in Indonesia, in collaboration with Indonesian partner institutions.
+A related strand looks at how canal blocks, installed as a
+restoration measure, change the physical and chemical properties of canal water.
+
+[Field campaign]{.tag} [Gas flux]{.tag} [Water chemistry]{.tag}
+
+::: {.callout-note appearance="simple"}
+Published in *Limnology and Oceanography Letters* (2026):
+[Methane emissions from canals draining tropical peatlands](https://doi.org/10.1002/lol2.70150).
+:::
+
+## Mangrove conversion to shrimp aquaculture
+
+Converting mangrove forest to aquaculture ponds changes not only how much carbon
+the soil holds but what kind of carbon it is, and which microbial communities are
+there to process it. I contribute soil and porewater analysis to this multi-site
+collaboration.
+
+[Soil carbon]{.tag} [Microbial ecology]{.tag}
+
+## Environmental justice and community-engaged research
+
+Before my current work I built spatial datasets for a study on tap water distrust
+in marginalised communities, running multilingual participant onboarding and data
+QA/QC. Earlier, at Nuestra Casa, I produced environmental-justice media combining
+GIS, academic research, and expert interviews, and translated scientific findings
+for English- and Spanish-speaking community members.
+
+This thread still shapes how I work: who the measurement is for is not a separate
+question from how it's made.
+
+[GIS]{.tag} [Spanish]{.tag} [Science communication]{.tag}
+
+## Methods
+
+::: {.grid .methods-grid}
+
+::: {.g-col-12 .g-col-md-4}
+### Field
+
+- Soil coring
+- Porewater sampling
+- LI-COR gas flux measurements
+- Water level logger deployment
+- Site characterisation and assessment
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### Laboratory
+
+- Loss on ignition (LOI)
+- Picarro isotope analysis
+- Dissolved organic carbon (DOC)
+- Elemental analyser operation
+- Mass spectrophotometry
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### Spatial & computational
+
+- ArcGIS Pro
+- Google Earth Engine
+- ArcPy automation
+- R — spatial analysis, statistics, visualisation
+- InSAR, Landsat, multi-sensor datasets
+:::
+
+:::

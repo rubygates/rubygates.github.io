@@ -1,0 +1,244 @@
+/* ---------------------------------------------------------------
+   Ruby Gates — site styles
+   Colours and fonts come from _brand.yml; this file is for layout
+   and the bits Bootstrap doesn't cover.
+   --------------------------------------------------------------- */
+
+:root {
+  --rg-garnet: #9b1b30;
+  --rg-ember: #c4384f;
+  --rg-ink: #1b1b1f;
+  --rg-slate: #5c5c68;
+  --rg-mist: #e9e4dd;
+}
+
+/* --- Typography ------------------------------------------------ */
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  margin-top: 2.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--rg-mist);
+}
+
+.subtitle {
+  color: var(--rg-slate);
+  font-weight: 400;
+}
+
+/* Comfortable measure for body text on wide screens. */
+main p,
+main li {
+  max-width: 42rem;
+}
+
+/* --- Navbar ---------------------------------------------------- */
+
+.navbar {
+  border-bottom: 1px solid var(--rg-mist);
+}
+
+.navbar-brand {
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.navbar .nav-link {
+  font-size: 0.95rem;
+}
+
+.navbar .nav-link.active {
+  border-bottom: 2px solid var(--rg-garnet);
+}
+
+/* --- Landing page --------------------------------------------- */
+
+.about-entity .about-image {
+  box-shadow: 0 10px 30px rgba(27, 27, 31, 0.12);
+}
+
+.about-links .about-link {
+  border: 1px solid var(--rg-mist);
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.about-links .about-link:hover {
+  background-color: var(--rg-mist);
+  border-color: var(--rg-slate);
+}
+
+/* --- Page banners ------------------------------------------------ */
+
+/* Driven by `title-block-banner: images/foo.jpg` in a page's YAML.
+   The scrim keeps white title text readable over any photo. */
+.quarto-title-banner {
+  position: relative;
+  min-height: 15rem;
+  display: flex;
+  align-items: flex-end;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.quarto-title-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(27, 27, 31, 0.15) 0%,
+    rgba(27, 27, 31, 0.35) 45%,
+    rgba(27, 27, 31, 0.72) 100%
+  );
+}
+
+/* Lift the title above the scrim. */
+.quarto-title-banner > * {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.quarto-title-banner .title {
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35);
+}
+
+.quarto-title-banner .subtitle {
+  color: rgba(255, 255, 255, 0.88);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 575px) {
+  .quarto-title-banner {
+    min-height: 10rem;
+  }
+}
+
+/* Photo credit / caption sitting under a banner. */
+.banner-credit {
+  margin-top: -0.5rem;
+  margin-bottom: 2rem;
+  color: var(--rg-slate);
+  font-size: 0.82rem;
+}
+
+/* --- Research --------------------------------------------------- */
+
+/* Three-column methods block; collapses to one column on small screens. */
+.methods-grid {
+  row-gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.methods-grid h3 {
+  /* Fixed height keeps the three lists aligned when a heading wraps. */
+  display: flex;
+  align-items: flex-end;
+  min-height: 2.9em;
+  margin-top: 0;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--rg-mist);
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--rg-slate);
+}
+
+.methods-grid ul {
+  padding-left: 1.1rem;
+  font-size: 0.95rem;
+}
+
+.methods-grid li {
+  margin-bottom: 0.3rem;
+}
+
+/* --- Publications ------------------------------------------------ */
+
+/* Hanging indent, the way a reference list normally reads. */
+.pub-list > p {
+  max-width: 46rem;
+  margin-bottom: 1.15rem;
+  padding-left: 1.5rem;
+  text-indent: -1.5rem;
+  font-size: 0.97rem;
+  line-height: 1.55;
+}
+
+.pub-venue {
+  color: var(--rg-slate);
+  font-size: 0.9rem;
+}
+
+/* Small pill labels for topic/method tags. */
+.tag {
+  display: inline-block;
+  margin: 0 0.3rem 0.3rem 0;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: var(--rg-mist);
+  color: var(--rg-slate);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* --- CV --------------------------------------------------------- */
+
+.cv-actions {
+  margin-bottom: 2rem;
+}
+
+.cv-entry {
+  padding-left: 1rem;
+  border-left: 2px solid var(--rg-mist);
+  margin-bottom: 1.75rem;
+}
+
+.cv-entry .cv-role {
+  margin-top: 0;
+  margin-bottom: 0.1rem;
+  font-size: 1.1rem;
+}
+
+.cv-meta {
+  display: block;
+  margin-bottom: 0.6rem;
+  color: var(--rg-slate);
+  font-size: 0.9rem;
+}
+
+/* --- Footer ------------------------------------------------------ */
+
+.nav-footer {
+  border-top: 1px solid var(--rg-mist);
+  font-size: 0.875rem;
+  color: var(--rg-slate);
+}
+
+/* --- Responsive -------------------------------------------------- */
+
+@media (max-width: 575px) {
+  h2 {
+    margin-top: 1.75rem;
+  }
+
+  .cv-entry {
+    padding-left: 0.75rem;
+  }
+}

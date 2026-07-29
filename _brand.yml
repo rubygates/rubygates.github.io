@@ -1,0 +1,33 @@
+meta:
+  name: Ruby Gates
+
+color:
+  palette:
+    garnet: "#9B1B30"
+    ember: "#C4384F"
+    ink: "#1B1B1F"
+    slate: "#5C5C68"
+    parchment: "#FCFBF9"
+    mist: "#E9E4DD"
+  primary: garnet
+  secondary: slate
+  foreground: ink
+  background: parchment
+
+typography:
+  fonts:
+    - family: Fraunces
+      source: google
+      weight: [400, 600, 700]
+    - family: Inter
+      source: google
+      weight: [400, 500, 600]
+  base:
+    family: Inter
+    size: 1.05rem
+    line-height: 1.65
+  headings:
+    family: Fraunces
+    weight: 600
+  link:
+    color: garnet

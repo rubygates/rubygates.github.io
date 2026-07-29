@@ -1,0 +1,47 @@
+---
+title: "Ruby Gates"
+subtitle: "Earth systems researcher working on peatland carbon, remote sensing, and land-use change."
+about:
+  template: trestles
+  image: images/profile.jpg
+  image-shape: rounded
+  image-width: 16em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:ruby.gates@icloud.com
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/rubygates/
+---
+
+I'm a researcher at the [Stanford Doerr School of Sustainability](https://sustainability.stanford.edu),
+where I study how tropical peatlands store and release carbon. Peatlands cover a
+small fraction of the land surface but hold an outsized share of its soil carbon,
+and drainage for agriculture is turning that store into a source.
+
+My work pairs field and laboratory measurement — soil cores, porewater chemistry,
+gas flux — with satellite remote sensing, so that what we can measure at a handful
+of sites can be extended across whole landscapes. Most of it is in Indonesian
+peatlands, alongside collaborative work on lowland peatlands in Costa Rica and on
+mangrove conversion.
+
+I hold an M.S. in Civil & Environmental Engineering and a B.S. in Earth Systems,
+both from Stanford. Alongside research I teach GIS and climate courses, and I
+care a lot about making this science legible outside the field.
+
+## Interests
+
+- Peatland biogeochemistry and carbon–climate feedbacks
+- InSAR and multi-sensor satellite remote sensing
+- Land-use change in Southeast Asia
+- Community-engaged research and science communication
+
+## Recent
+
+- **2026** — Canal methane paper out in *Limnology and Oceanography Letters*
+  ([DOI](https://doi.org/10.1002/lol2.70150))
+- **2026** — Teaching Advanced GIS at Stanford for the second year
+- **2025** — First-author poster on peatland subsidence, AGU Fall Meeting
+- **2025** — Dean's Award, Stanford Doerr School of Sustainability
+- **2024** — Presented canal-block research at Peat-IMPACTS, Yogyakarta

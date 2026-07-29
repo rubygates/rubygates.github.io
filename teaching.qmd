@@ -1,0 +1,53 @@
+---
+title: "Teaching"
+subtitle: "Stanford University"
+title-block-banner: images/banner-costarica2025-22.jpg
+title-block-banner-color: white
+toc: false
+---
+
+I've served as a teaching assistant for four courses at Stanford, mostly in
+spatial analysis and climate. The GIS courses are lab-based, which I like: students
+arrive with a research question and leave having actually built something.
+
+::: {.cv-entry}
+### Advanced GIS {.cv-role}
+[Teaching Assistant · Winter 2025, Winter 2026]{.cv-meta}
+
+- Led computer lab instruction and supported advanced spatial analysis projects
+- Mentored students on required GIS course projects
+- Authored original laboratory exercises used in both offerings of the course
+- Held office hours and provided technical support
+:::
+
+::: {.cv-entry}
+### Mitigating Climate Change through Soil Management {.cv-role}
+[Teaching Assistant · Winter 2025]{.cv-meta}
+
+- Designed and wrote homework assignments aligned with course learning objectives
+- Graded coursework and provided individualised feedback
+- Coordinated and supported field-based instructional activities and field trips
+:::
+
+::: {.cv-entry}
+### Introduction to GIS {.cv-role}
+[Teaching Assistant · Fall 2024]{.cv-meta}
+
+- Assisted students in a computer lab setting with spatial analysis workflows
+- Held office hours and supported project development
+:::
+
+::: {.cv-entry}
+### Understanding Energy {.cv-role}
+[Teaching Assistant · Summer 2024]{.cv-meta}
+
+- Authored homework assignments and exam questions
+- Graded assignments and exams
+- Held office hours and supported student learning
+- Assisted with exam administration and field trip logistics
+:::
+
+## Get in touch
+
+If you're a student looking for help with a spatial analysis project, or an
+instructor wanting to talk about lab design, [email me](mailto:ruby.gates@icloud.com).

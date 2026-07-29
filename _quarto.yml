@@ -1,0 +1,52 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Ruby Gates"
+  description: "Ruby Gates — Earth systems researcher working on peatland carbon, remote sensing, and land-use change."
+  # If you later buy a domain, change this one line and re-render.
+  site-url: "https://rubygates.netlify.app"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+      - href: about.qmd
+        text: About
+    right:
+      - icon: envelope
+        href: "mailto:ruby.gates@icloud.com"
+        aria-label: Email
+      - icon: linkedin
+        href: "https://www.linkedin.com/in/rubygates/"
+        aria-label: LinkedIn
+  page-footer:
+    left: "© 2026 Ruby Gates"
+    right: "Built with [Quarto](https://quarto.org)"
+  search: true
+  open-graph: true
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+    toc-location: right
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: true
+
+execute:
+  freeze: auto
+
+editor: visual

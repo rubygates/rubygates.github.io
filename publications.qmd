@@ -1,0 +1,54 @@
+---
+title: "Publications"
+title-block-banner: images/banner-costarica2025-43.jpg
+title-block-banner-color: white
+toc: true
+toc-depth: 2
+---
+
+## Peer-reviewed
+
+::: {.pub-list}
+Perryman, C.R., Bowen, J.C., Silviani Putri Aulian Barry, D., Dayanti, E.,
+Andriyani, Y., **Gates, R.L.**, Novita, N., Anshari, G.Z., Hoyt, A.M. (2026).
+Methane emissions from canals draining tropical peatlands: Constraining temporal
+variability and emissions pathways.
+[*Limnology and Oceanography Letters*, 11: e70150.]{.pub-venue}
+[DOI: 10.1002/lol2.70150](https://doi.org/10.1002/lol2.70150)
+:::
+
+## Manuscripts in preparation
+
+::: {.pub-list}
+**Gates, R.L.**, et al.
+*Assessing Spatial Variability in Peatland Subsidence in Southeast Asia Using
+InSAR Remote Sensing.* [First author.]{.pub-venue}
+
+Shahan, J., Erazo, N., Bowman, J., Molina-Moreira, N., Perryman, C.R., Moritsch, M.,
+Moomaw, A., Vaughn, D., **Gates, R.L.**, Monge, R., Carrera, L., Garcia, J.I.,
+Villegas, P., Lakhamraju, R., Palacios, D.T., Hoyt, A.M.
+*Mangrove Forest Conversion to Shrimp Aquaculture Alters Soil Carbon Quality and
+Soil Microbial Community Structure.*
+:::
+
+## Conference presentations
+
+::: {.pub-list}
+**Gates, R.L.**, Neely, W., Perryman, C.R., Bowen, J.C., Knight, R., Anshari, G.Z.,
+Novita, N., Konings, A., Hoyt, A.M.
+*Assessing Spatial Variability in Peatland Subsidence in Southeast Asia Using
+InSAR Remote Sensing.*
+[AGU Fall Meeting, December 2025. Poster.]{.pub-venue}
+
+Breyer, C., Perryman, C.R., Bowen, J.C., **Gates, R.L.**, Giraldo-Sanclemente, W.,
+Pérez, A.G., Loisel, J., Cadillo-Quiroz, H., Hoyt, A.M.
+*Large Variability in Dissolved Organic Matter Quality Across Lowland Peatlands in
+Costa Rica.*
+[AGU Fall Meeting, December 2025. Poster.]{.pub-venue}
+
+Erindayanti, Bowen, J.C., Perryman, C.R., Silviani, D., **Gates, R.L.**,
+Andriyani, Y., Anshari, G.Z., Gusmayanti, E., Hoyt, A.M.
+*The Effect of Canal Blocks on Physical and Chemical Properties of Canal Waters in
+Degraded Peatlands.*
+[Peat-IMPACTS, Yogyakarta, Indonesia. December 2024.]{.pub-venue}
+:::
