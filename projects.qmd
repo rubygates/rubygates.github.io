@@ -55,6 +55,30 @@ How funding structure shapes wildfire mitigation, comparing Marin and Santa Clar
 :::
 ::::
 :::::
+
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+::: card-body
+#### Pacific blue carbon framework
+
+Four states, four approaches to coastal carbon accounting, and no shared picture — a proposed West Coast MOU to harmonize them.
+
+[Blue carbon]{.tag} [Coastal policy]{.tag}
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+::: card-body
+#### Klamath River native foods
+
+What dams, land management, and policy have done to Indigenous access to native foods along the Klamath.
+
+[Environmental justice]{.tag} [Indigenous rights]{.tag}
+:::
+::::
+:::::
 :::::::::::::::
 
 ## Spatial analysis and remote sensing
@@ -123,7 +147,45 @@ The framing that stuck with me: siting decisions for giga-scale renewables land 
 
 [Mapping portfolio [· 12pp · 4MB]{.dl-meta}](projects/renewables-spatial-planning-portfolio.pdf){.dl .dl-doc}
 
-## Climate policy and wildfire
+## Climate and coastal policy
+
+### A U.S. Pacific blue carbon coordination framework
+
+*OCEANS 123 · Spring 2026*
+
+Blue carbon — the carbon held by tidal marshes, seagrasses, and mangroves — is
+stored in waterlogged, anoxic soils that lock it away far more effectively than
+forest. Per hectare, a Pacific Northwest forested tidal swamp outperforms almost
+anything else on the coast. It is a very small area doing a disproportionate share
+of climate mitigation, and degrading it doesn't just stop the uptake: it releases
+methane, removes storm and sea-level barriers, and cuts biodiversity and nutrient
+filtration with it.
+
+The problem this brief takes on is that no one is accounting for it coherently.
+California has ambitious targets but excluded roughly 57,000 acres of coastal salt
+marsh, tidal scrub-shrub, and seagrass from its 2022 plan. Oregon is the first U.S.
+state to integrate blue carbon into a natural and working lands inventory. Washington
+has strong climate law under the Climate Commitment Act but no dedicated coastal
+carbon lead. Alaska has the most extensive coastline of the four, no statewide
+climate plan, and an active kelp carbon-farming industry. Every state holds a piece;
+none holds the whole picture.
+
+I mapped blue carbon extent and 2050 land-cover vulnerability across all four
+states, compared their planning vehicles, statutory targets, lead agencies,
+inventory coverage, funding mechanisms, and tribal co-management arrangements side
+by side, and proposed a five-phase West Coast memorandum of understanding — NOAA
+convening the existing Pacific Northwest Blue Carbon Working Group, with seats for
+Alaska and tribal nations, harmonised accounting standards, defined protection,
+restoration, commercial and tribal zones, and state policy windows synchronised to
+a shared schedule.
+
+::: proj-figure
+![Salt Marsh: a key blue carbon resource](images/projects/salt-marsh.jpg){fig-alt="Salt marsh at the water's edge"}
+:::
+
+[Blue carbon]{.tag} [Coastal policy]{.tag} [GIS]{.tag} [Carbon accounting]{.tag}
+
+[Policy brief [· 10pp · 2.8MB]{.dl-meta}](projects/pacific-blue-carbon-brief.pdf){.dl .dl-slides}
 
 ### Funding models for governing wildfire resilience
 
