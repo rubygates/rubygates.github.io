@@ -44,6 +44,15 @@ main li {
   max-width: 42rem;
 }
 
+/* ...but not the paragraphs Quarto wraps around images, or the figure gets
+   squeezed to the text measure and sits off-centre under its caption. */
+main figure p,
+main .quarto-figure p,
+main .proj-figure p,
+main .cell-output-display p {
+  max-width: none;
+}
+
 /* --- Navbar ---------------------------------------------------- */
 
 /* #7AA2C4 is light enough that white text fails contrast (~2.7:1), so the
