@@ -1,87 +1,61 @@
 ---
 title: "Research"
-subtitle: "Carbon, water, and land-use change in tropical wetland systems"
+subtitle: "Carbon dynamics, remote sensing, and land-use change"
 title-block-banner: images/banner-5.jpg
 title-block-banner-color: white
 toc: true
 toc-depth: 2
 ---
 
-Tropical peatlands hold roughly a fifth of the world's soil carbon in about three
-percent of its land area. When they are drained — for oil palm, for timber, for
-aquaculture — that carbon starts moving. My research asks how much is moving,
-through which pathways, and how far a measurement at one site can be trusted to
-describe the landscape around it.
+A lot of environmental questions look different at scale. A soil carbon measurement can be precise at a single point and misleading across a landscape; a satellite image can cover the landscape but miss what’s happening beneath the surface. I am seeking to expand my research at that seam — pairing field and lab measurements with satellite remote sensing to say something reliable at both scales.
 
-Most of my work is in Indonesian peatlands, with collaborative projects on lowland
-peatlands in Costa Rica and on mangrove conversion. I work across scales — a soil
-core in a drainage ditch, a satellite pass over ten thousand hectares — because
-neither answers the question alone.
+Most of my current work is in Indonesian peatlands, with collaborative projects on lowland peatlands in Costa Rica and in other soil carbon projects. Peatlands hold roughly a fifth of the world’s soil carbon in about three percent of its land area; when they’re drained, that carbon starts moving. My work asks how much, through which pathways, and how far a measurement at one site can be trusted to describe the landscape around it.
 
 ## Peatland subsidence from space
 
 *First author · manuscript in preparation*
 
-Drained peat compacts and oxidises, and the ground surface drops. That subsidence
-is a useful proxy for carbon loss, but ground-based measurements are sparse and
-hard to scale. I use InSAR — interferometric synthetic aperture radar — to measure
-surface deformation across Southeast Asian peatlands at satellite scale, and to
-characterise how variable subsidence is *within* a landscape rather than only
-between land-use classes.
+Drained peat compacts and oxidizes, and the ground surface drops. That subsidence is a useful proxy for carbon loss, but ground-based measurements are sparse and hard to scale. Here we use InSAR — interferometric synthetic aperture radar — to measure surface deformation across Southeast Asian peatlands at satellite scale, and to characterize how variable subsidence is acorss land-use classes.
 
-The variability question matters practically: if subsidence differs by a factor of
-two across a single concession, then a carbon accounting method built on one
-representative plot is not measuring what it claims to.
-
-[InSAR]{.tag} [Google Earth Engine]{.tag} [Landsat]{.tag} [Remote sensing]{.tag}
+[InSAR]{.tag} [Landsat]{.tag} [Remote sensing]{.tag} [GIS]{.tag}
 
 ## Methane from peatland drainage canals
 
 *Published · Limnology and Oceanography Letters, 2026*
 
-Drainage canals are the plumbing of a converted peatland, and they are also an
-emissions pathway that plot-scale flux measurements miss entirely. This work
-constrains how canal methane emissions vary over time and identifies the pathways
-— diffusion, ebullition, degassing — that carry carbon out of the system.
+Drainage canals are a key driver of peatland conversion, and further understanding thier emissions pathways is essential to proper scoping and reporting. This work constrains how canal methane emissions vary over time and identifies the pathways — diffusion, ebullition, degassing — that carry carbon out of the system.
 
-Fieldwork in Indonesia in collaboration with Indonesian partner institutions. A
-related strand looks at how canal blocks, installed as a restoration measure,
-change the physical and chemical properties of canal water.
+Fieldwork in Indonesia in collaboration with Indonesian partner institutions. A related strand looks at how canal blocks, installed as a restoration measure, change the physical and chemical properties of canal water.
 
-[Field campaign]{.tag} [Gas flux]{.tag} [Water chemistry]{.tag}
+My main contributions to this work came in the form of isotopic signature analyis.
+
+[Field campaign]{.tag} [Gas flux]{.tag} [Water chemistry]{.tag} [Stable Isotopes]{.tag}
 
 ::: {.callout-note appearance="simple"}
-Read the paper:
-[Methane emissions from canals draining tropical peatlands](https://doi.org/10.1002/lol2.70150)
-(*Limnol. Oceanogr. Lett.* 11: e70150).
+Read the paper: [Methane emissions from canals draining tropical peatlands](https://doi.org/10.1002/lol2.70150) (*Limnol. Oceanogr. Lett.* 11: e70150).
 :::
 
 ## Mangrove conversion to shrimp aquaculture
 
 *Manuscript in preparation*
 
-Converting mangrove forest to aquaculture ponds changes not only how much carbon
-the soil holds but what kind of carbon it is, and which microbial communities are
-there to process it. I contribute soil and porewater analysis to this multi-site
-collaboration.
+Converting mangrove forest to aquaculture ponds changes not only how much carbon the soil holds but what kind of carbon it is, and which microbial communities are there to process it.
 
-[Soil carbon]{.tag} [Porewater]{.tag} [Microbial ecology]{.tag}
+In this multi-site analysis I contributed through lab preparation of soil cores and carbon measurements.
+
+[Soil carbon]{.tag} [Microbial ecology]{.tag}
 
 ## Dissolved organic matter in Costa Rican peatlands
 
 *Collaborative · presented at AGU 2025*
 
-Lowland tropical peatlands outside Southeast Asia are comparatively understudied.
-This collaboration characterises how variable dissolved organic matter quality is
-across Costa Rican sites — a baseline question that has to be answered before
-anyone can say what degradation does to it.
+Lowland tropical peatlands outside Southeast Asia are comparatively understudied. This collaboration characterizes how variable dissolved organic matter quality is across Costa Rican sites — a baseline question that has to be answered before anyone can say what degradation does to it.
 
 [DOC]{.tag} [Water chemistry]{.tag}
 
 ## Methods
 
-::: {.grid .methods-grid}
-
+:::::: {.grid .methods-grid}
 ::: {.g-col-12 .g-col-md-4}
 ### Field
 
@@ -89,7 +63,7 @@ anyone can say what degradation does to it.
 - Porewater sampling
 - LI-COR gas flux measurements
 - Water level logger deployment
-- Site characterisation and assessment
+- Site characterization and assessment
 :::
 
 ::: {.g-col-12 .g-col-md-4}
@@ -98,7 +72,7 @@ anyone can say what degradation does to it.
 - Loss on ignition (LOI)
 - Picarro isotope analysis
 - Dissolved organic carbon (DOC)
-- Elemental analyser operation
+- Elemental analyzer operation
 - Mass spectrophotometry
 :::
 
@@ -108,57 +82,33 @@ anyone can say what degradation does to it.
 - ArcGIS Pro
 - Google Earth Engine
 - ArcPy automation
-- R — spatial analysis, statistics, visualisation
+- R — spatial analysis, statistics, visualization
 - InSAR, Landsat, multi-sensor datasets
 :::
-
-:::
+::::::
 
 ## Publications
 
 ### Peer-reviewed
 
-::: {.pub-list}
-Perryman, C.R., Bowen, J.C., Silviani Putri Aulian Barry, D., Dayanti, E.,
-Andriyani, Y., **Gates, R.L.**, Novita, N., Anshari, G.Z., Hoyt, A.M. (2026).
-Methane emissions from canals draining tropical peatlands: Constraining temporal
-variability and emissions pathways.
-[*Limnology and Oceanography Letters*, 11: e70150.]{.pub-venue}
-[DOI: 10.1002/lol2.70150](https://doi.org/10.1002/lol2.70150)
+::: pub-list
+Perryman, C.R., Bowen, J.C., Silviani Putri Aulian Barry, D., Dayanti, E., Andriyani, Y., **Gates, R.L.**, Novita, N., Anshari, G.Z., Hoyt, A.M. (2026). Methane emissions from canals draining tropical peatlands: Constraining temporal variability and emissions pathways. [*Limnology and Oceanography Letters*, 11: e70150.]{.pub-venue} [DOI: 10.1002/lol2.70150](https://doi.org/10.1002/lol2.70150)
 :::
 
 ### Manuscripts in preparation
 
-::: {.pub-list}
-**Gates, R.L.**, et al.
-*Assessing Spatial Variability in Peatland Subsidence in Southeast Asia Using
-InSAR Remote Sensing.* [First author.]{.pub-venue}
+::: pub-list
+**Gates, R.L.**, et al. *Assessing Spatial Variability in Peatland Subsidence in Southeast Asia Using InSAR Remote Sensing.* [First author.]{.pub-venue}
 
-Shahan, J., Erazo, N., Bowman, J., Molina-Moreira, N., Perryman, C.R., Moritsch, M.,
-Moomaw, A., Vaughn, D., **Gates, R.L.**, Monge, R., Carrera, L., Garcia, J.I.,
-Villegas, P., Lakhamraju, R., Palacios, D.T., Hoyt, A.M.
-*Mangrove Forest Conversion to Shrimp Aquaculture Alters Soil Carbon Quality and
-Soil Microbial Community Structure.*
+Shahan, J., Erazo, N., Bowman, J., Molina-Moreira, N., Perryman, C.R., Moritsch, M., Moomaw, A., Vaughn, D., **Gates, R.L.**, Monge, R., Carrera, L., Garcia, J.I., Villegas, P., Lakhamraju, R., Palacios, D.T., Hoyt, A.M. *Mangrove Forest Conversion to Shrimp Aquaculture Alters Soil Carbon Quality and Soil Microbial Community Structure.*
 :::
 
 ### Conference presentations
 
-::: {.pub-list}
-**Gates, R.L.**, Neely, W., Perryman, C.R., Bowen, J.C., Knight, R., Anshari, G.Z.,
-Novita, N., Konings, A., Hoyt, A.M.
-*Assessing Spatial Variability in Peatland Subsidence in Southeast Asia Using
-InSAR Remote Sensing.*
-[AGU Fall Meeting, December 2025. Poster.]{.pub-venue}
+::: pub-list
+**Gates, R.L.**, Neely, W., Perryman, C.R., Bowen, J.C., Knight, R., Anshari, G.Z., Novita, N., Konings, A., Hoyt, A.M. *Assessing Spatial Variability in Peatland Subsidence in Southeast Asia Using InSAR Remote Sensing.* [AGU Fall Meeting, December 2025. Poster.]{.pub-venue}
 
-Breyer, C., Perryman, C.R., Bowen, J.C., **Gates, R.L.**, Giraldo-Sanclemente, W.,
-Pérez, A.G., Loisel, J., Cadillo-Quiroz, H., Hoyt, A.M.
-*Large Variability in Dissolved Organic Matter Quality Across Lowland Peatlands in
-Costa Rica.*
-[AGU Fall Meeting, December 2025. Poster.]{.pub-venue}
+Breyer, C., Perryman, C.R., Bowen, J.C., **Gates, R.L.**, Giraldo-Sanclemente, W., Pérez, A.G., Loisel, J., Cadillo-Quiroz, H., Hoyt, A.M. *Large Variability in Dissolved Organic Matter Quality Across Lowland Peatlands in Costa Rica.* [AGU Fall Meeting, December 2025. Poster.]{.pub-venue}
 
-Erindayanti, Bowen, J.C., Perryman, C.R., Silviani, D., **Gates, R.L.**,
-Andriyani, Y., Anshari, G.Z., Gusmayanti, E., Hoyt, A.M.
-*The Effect of Canal Blocks on Physical and Chemical Properties of Canal Waters in
-Degraded Peatlands.*
-[Peat-IMPACTS, Yogyakarta, Indonesia. December 2024.]{.pub-venue}
+Erindayanti, Bowen, J.C., Perryman, C.R., Silviani, D., **Gates, R.L.**, Andriyani, Y., Anshari, G.Z., Gusmayanti, E., Hoyt, A.M. *The Effect of Canal Blocks on Physical and Chemical Properties of Canal Waters in Degraded Peatlands.* [Peat-IMPACTS, Yogyakarta, Indonesia. December 2024.]{.pub-venue}
 :::

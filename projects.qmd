@@ -5,65 +5,57 @@ toc: true
 toc-depth: 2
 ---
 
-Work from across my degrees — spatial analysis, groundwater geophysics, wildfire
-policy, and writing on land and Indigenous rights. Everything here is downloadable
-in full.
+A mix of things I’ve worked on across my degrees. Spatial analysis, groundwater geophysics, wildfire and energy policy, environmental justice, and some writing on land and Indigenous rights. All full documents linked below.
 
-::: {.grid .project-grid}
-
-::: {.g-col-12 .g-col-md-6}
-::: {.card .h-100}
-::: {.card-body}
+::::::::::::::: {.grid .project-grid}
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+::: card-body
 #### Vegetation optical depth in peatlands
 
-Testing whether microwave remote sensing can distinguish land use in Southeast
-Asian peatlands where cloud cover defeats optical sensors.
+Testing whether microwave remote sensing can distinguish land use in Southeast Asian peatlands where cloud cover defeats optical sensors.
 
 [Remote sensing]{.tag} [Peatlands]{.tag}
 :::
-:::
-:::
+::::
+:::::
 
-::: {.g-col-12 .g-col-md-6}
-::: {.card .h-100}
-::: {.card-body}
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+::: card-body
 #### Groundwater recharge, San Joaquin
 
-Assessing recharge potential across a 3,095 km² subbasin using airborne
-electromagnetic data to map the subsurface.
+Assessing recharge potential across a 3,095 km² subbasin using airborne electromagnetic data to map the subsurface.
 
 [Geophysics]{.tag} [AEM]{.tag} [Groundwater]{.tag}
 :::
-:::
-:::
+::::
+:::::
 
-::: {.g-col-12 .g-col-md-6}
-::: {.card .h-100}
-::: {.card-body}
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+::: card-body
 #### Renewables spatial planning
 
-A mapping portfolio on giga-scale renewables and transmission, centred on Barrio
-Logan and San Diego County.
+A mapping portfolio on giga-scale renewables and transmission, centered on Barrio Logan and San Diego County.
 
 [GIS]{.tag} [Energy justice]{.tag}
 :::
-:::
-:::
+::::
+:::::
 
-::: {.g-col-12 .g-col-md-6}
-::: {.card .h-100}
-::: {.card-body}
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+::: card-body
 #### Wildfire resilience funding
 
-How funding structure shapes wildfire mitigation, comparing Marin and Santa Clara
-counties — with a policy memo recommending a parcel tax.
+How funding structure shapes wildfire mitigation, comparing Marin and Santa Clara counties — with a policy memo recommending a parcel tax.
 
 [Policy]{.tag} [Wildfire]{.tag}
 :::
-:::
-:::
-
-:::
+::::
+:::::
+:::::::::::::::
 
 ## Spatial analysis and remote sensing
 
@@ -71,16 +63,9 @@ counties — with a policy memo recommending a parcel tax.
 
 *ESS 224 / CEE 260D · with Esther Filipek and Amelia Hawkins*
 
-Southeast Asia holds roughly 25 Mha of tropical peatland storing on the order of
-70 Gt of carbon, and by 2015 only about 6% of it remained undisturbed. Monitoring
-that conversion is genuinely hard: persistent cloud cover, dense canopies, and
-thinning optical datasets. Microwave remote sensing sees through cloud, so the
-question we asked was how well vegetation optical depth — a microwave-derived
-measure of canopy water content and structure — separates intact peat swamp forest
-from drained and converted land.
+Southeast Asia holds roughly 25 Mha of tropical peatland storing on the order of 70 Gt of carbon, and by 2015 only about 6% of it remained undisturbed. Monitoring that conversion is genuinely hard: persistent cloud cover, dense canopies, and thinning optical datasets. Microwave remote sensing sees through cloud, so the question we asked was how well vegetation optical depth — a microwave-derived measure of canopy water content and structure — separates intact peat swamp forest from drained and converted land.
 
-This is the closest of my coursework to my current research, and it's where the
-remote sensing side of that work started.
+This is the closest of my coursework to my current research, and it's where the remote sensing side of that work started.
 
 [VOD]{.tag} [Microwave remote sensing]{.tag} [Land-use change]{.tag}
 
@@ -90,35 +75,21 @@ remote sensing side of that work started.
 
 *Geophysics 190: Near-Surface Geophysics — Imaging Groundwater Systems · advised by Rosemary Knight*
 
-The Eastern San Joaquin Basin covers 3,095 km² and supplies groundwater to nearly
-800,000 people, with water levels declining and chloride concentrations rising
-from sustained overdraft. Managed recharge is one response, but you can't recharge
-an aquifer if surface water has no path down to it.
+The Eastern San Joaquin Basin covers 3,095 km² and supplies groundwater to nearly 800,000 people, with water levels declining and chloride concentrations rising from sustained overdraft. Managed recharge is one response, but you can't recharge an aquifer if surface water has no path down to it.
 
-This report uses airborne electromagnetic (AEM) data — resistivity measured by
-helicopter survey — to infer sediment type at depth and map where coarse material
-provides that path. I assessed recharge viability on three metrics: fraction of
-coarse-dominated material, path length to the water table, and depth to the
-first no-flow boundary. The northeastern basin and a southward-trailing band came
-out most viable.
+This report uses airborne electromagnetic (AEM) data — resistivity measured by helicopter survey — to infer sediment type at depth and map where coarse material provides that path. I assessed recharge viability on three metrics: fraction of coarse-dominated material, path length to the water table, and depth to the first no-flow boundary. The northeastern basin and a southward-trailing band came out most viable.
 
-[AEM]{.tag} [Resistivity]{.tag} [Groundwater]{.tag} [Spatial modelling]{.tag}
+[AEM]{.tag} [Resistivity]{.tag} [Groundwater]{.tag} [Spatial ]{.tag}modeling
 
-[Full report (PDF, 40pp, 17MB)](projects/san-joaquin-recharge-report.pdf) ·
-[Presentation (PDF, 47MB)](projects/san-joaquin-recharge-presentation.pdf)
+[Full report (PDF, 40pp, 17MB)](projects/san-joaquin-recharge-report.pdf) · [Presentation (PDF, 47MB)](projects/san-joaquin-recharge-presentation.pdf)
 
 ### Spatial planning for giga-scale renewables and transmission
 
 *Mapping portfolio · service-learning course advised with California Environmental Justice Alliance and Sierra Club staff, supported by the Haas Center for Public Service*
 
-A mapping portfolio focused on Barrio Logan and San Diego County, covering
-CalEnviroScreen scores, levelized cost of energy for solar development, land-use
-conflicts across wind ordinances and environmental risk, transmission capacity,
-fossil gas plant retirement, renewable resources on Native land, and distributed
-energy.
+A mapping portfolio focused on Barrio Logan and San Diego County, covering CalEnviroScreen scores, levelized cost of energy for solar development, land-use conflicts across wind ordinances and environmental risk, transmission capacity, fossil gas plant retirement, renewable resources on Native land, and distributed energy.
 
-The framing that stuck with me: siting decisions for giga-scale renewables land on
-specific communities, and the map you draw determines which ones.
+The framing that stuck with me: siting decisions for giga-scale renewables land on specific communities, and the map you draw determines which ones.
 
 [ArcGIS Pro]{.tag} [CalEnviroScreen]{.tag} [Energy justice]{.tag}
 
@@ -130,37 +101,21 @@ specific communities, and the map you draw determines which ones.
 
 *CEE 265 · with Sophia Bonanno, Laura Kubiatko, and Kaitlyn Sanchez*
 
-Marin and Santa Clara counties both face rising wildfire risk from climate change
-and wildland–urban interface development, and both have serious mitigation
-programmes — but they fund them completely differently. Marin passed a parcel tax
-in 2020 with 70% voter approval, giving locally controlled multi-year funding.
-Santa Clara operates on conditional, donor-directed grants.
+Marin and Santa Clara counties both face rising wildfire risk from climate change and wildland–urban interface development, and both have serious mitigation programs— but they fund them completely differently. Marin passed a parcel tax in 2020 with 70% voter approval, giving locally controlled multi-year funding. Santa Clara operates on conditional, donor-directed grants.
 
-We asked how that difference drives outcomes. The tax model offers stability and a
-larger consistent pool but carries electoral risk; the grant model is flexible but
-short-horizon and administratively decentralised. The complication is demographic:
-Marin is 70% white with 88% of homes in the WUI, Santa Clara far more
-heterogeneous with 39% — so Marin's model doesn't transplant cleanly.
+We asked how that difference drives outcomes. The tax model offers stability and a larger consistent pool but carries electoral risk; the grant model is flexible but short-horizon and administratively decentralised. The complication is demographic: Marin is 70% white with 88% of homes in the WUI, Santa Clara far more heterogeneous with 39% — so Marin's model doesn't transplant cleanly.
 
-The accompanying memo recommends Santa Clara implement a parcel tax anyway, with
-adaptations.
+The accompanying memo recommends Santa Clara implement a parcel tax anyway, with adaptations.
 
 [Policy analysis]{.tag} [Wildfire]{.tag} [Governance]{.tag}
 
-[Presentation (PDF, 2.2MB)](projects/wildfire-funding-presentation.pdf) ·
-[Policy memo (PDF, 1.3MB)](projects/wildfire-parcel-tax-memo.pdf)
+[Presentation (PDF, 2.2MB)](projects/wildfire-funding-presentation.pdf) · [Policy memo (PDF, 1.3MB)](projects/wildfire-parcel-tax-memo.pdf)
 
 ### Cultural burning as a response to California's fire season
 
 *GEOLSCI 20 · Spring 2022*
 
-Forest fires have grown in size and severity over the past two decades, but the
-palaeo record complicates the obvious reading: current biomass burning rates
-aren't historically unusual so much as *out of equilibrium* with the current
-climate, following a twentieth-century fire deficit and the biomass build-up that
-came with it. This vignette argues for cultural burning — Indigenous fire
-stewardship — as a response that addresses the build-up rather than only the
-ignition.
+Forest fires have grown in size and severity over the past two decades, but the paleo record complicates the obvious reading: current biomass burning rates aren't historically unusual so much as *out of equilibrium* with the current climate, following a twentieth-century fire deficit and the biomass build-up that came with it. This vignette argues for cultural burning — Indigenous fire stewardship — as a response that addresses the build-up rather than only the ignition.
 
 [Fire ecology]{.tag} [Palaeoclimate]{.tag} [Indigenous stewardship]{.tag}
 
@@ -172,16 +127,9 @@ ignition.
 
 *PWR 2: The Rhetoric of Everyday Conservation · advised by Katherine Rothschild*
 
-An examination of what prevents Klamath River Indigenous communities from
-accessing native foods — dams, land management policy, and the externalities of a
-river reshaped for other purposes — read through settler colonialism and
-capitalist incorporation. The Klamath was once the third most salmon-productive
-river in the West; the fishing that drew settlers in the 1850s is inseparable from
-the displacement that followed.
+An examination of what prevents Klamath River Indigenous communities from accessing native foods — dams, land management policy, and the externalities of a river reshaped for other purposes — read through settler colonialism and capitalist incorporation. The Klamath was once the third most salmon-productive river in the West; the fishing that drew settlers in the 1850s is inseparable from the displacement that followed.
 
-Native foods aren't only nutrition here. Fishing, hunting, gathering, basket
-weaving, medicinal practice, and ceremony are bound up in access to them, so
-losing that access means losing cultural practice.
+Native foods aren't only nutrition here. Fishing, hunting, gathering, basket weaving, medicinal practice, and ceremony are bound up in access to them, so losing that access means losing cultural practice.
 
 [Environmental justice]{.tag} [Indigenous rights]{.tag} [Water policy]{.tag}
 
@@ -191,10 +139,7 @@ losing that access means losing cultural practice.
 
 *ESS 155: Soil Science · with Jack Volpert, Isa Vila, Jason Swanepoel, and Elias Aceves*
 
-Pie Ranch works to cultivate a just food system from seed to table through food
-education, farmer pathways, and regional partnerships. We worked with them on soil
-health and carbon sequestration — what their management practices were doing to
-soil carbon, and what would improve it.
+Pie Ranch works to cultivate a just food system from seed to table through food education, farmer pathways, and regional partnerships. We worked with them on soil health and carbon sequestration — what their management practices were doing to soil carbon, and what would improve it.
 
 [Soil science]{.tag} [Carbon sequestration]{.tag} [Agriculture]{.tag}
 
@@ -206,23 +151,17 @@ soil carbon, and what would improve it.
 
 *BOSP Santiago · November 2023*
 
-Written during my term in Santiago, Chile. A comparison of the energy mixes of the
-world's two largest energy consumers, and a companion essay on how two economies
-of that scale are positioned to respond to climate change.
+Written during my term in Santiago, Chile. A comparison of the energy mixes of the world's two largest energy consumers, and a companion essay on how two economies of that scale are positioned to respond to climate change.
 
 [Energy policy]{.tag} [Comparative analysis]{.tag}
 
-[Energy matrices (PDF, 9pp)](projects/us-china-energy-matrices.pdf) ·
-[Climate response (PDF, 7pp)](projects/us-china-climate-response.pdf)
+[Energy matrices (PDF, 9pp)](projects/us-china-energy-matrices.pdf) · [Climate response (PDF, 7pp)](projects/us-china-climate-response.pdf)
 
 ### The tangibility of "the cloud"
 
 *ARCHLGY 144 · Spring 2024*
 
-An archaeological read on the materiality of digital data — where "the cloud"
-physically is, what data storage facilities do to the places that host them, and
-how that compares to the material remains archaeology usually works from. A
-different use of the anthropology minor.
+An archaeological read on the materiality of digital data — where "the cloud" physically is, what data storage facilities do to the places that host them, and how that compares to the material remains archaeology usually works from. A different use of the anthropology minor.
 
 [Archaeology]{.tag} [Materiality]{.tag} [Infrastructure]{.tag}
 

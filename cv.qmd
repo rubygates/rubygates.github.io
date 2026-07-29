@@ -1,40 +1,45 @@
 ---
 title: "CV"
-subtitle: "Earth systems · peatland biogeochemistry · remote sensing"
+subtitle: "Civil and Environmental Engineering M.S., Earth Systems B.S., Soil Carbon Research Assistant" 
 toc: true
 toc-depth: 2
 ---
 
+```{=html}
 <!-- To offer a PDF download, export a redacted CV (no phone number, no referees)
      as cv.pdf in this folder, then uncomment:
 ::: {.cv-actions}
 [Download CV (PDF)](cv.pdf){.btn .btn-outline-primary download="CV_RubyGates_2026.pdf"}
 :::
 -->
+```
 
 ## Education
 
-::: {.cv-entry}
+::: cv-entry
 ### M.S., Civil & Environmental Engineering {.cv-role}
+
 [Stanford University · Department of Civil & Environmental Engineering]{.cv-meta}
 :::
 
-::: {.cv-entry}
+::: cv-entry
 ### B.S., Earth Systems — Minor in Anthropology {.cv-role}
+
 [Stanford University · Doerr School of Sustainability]{.cv-meta}
 
 - Research across three departments; 2.5+ years in a biogeochemistry laboratory
 - Notation in Science Communication (NSC), Program in Writing and Rhetoric
 - Member, Scope 3 Emissions Working Group
 - International studies program, Santiago, Chile
-- Collaborated with 5+ community organisations through academic and extracurricular research
+- Collaborated with 5+ community organizations through academic and extracurricular research
 - Captain, Women's Ultimate Frisbee — competed at national level
 :::
 
 ## Academic & research experience
 
-::: {.cv-entry}
+::: cv-entry
 ### Research Assistant {.cv-role}
+
 [Stanford Doerr School of Sustainability · Winter 2024 – present]{.cv-meta}
 
 - Quantifying carbon emissions from Indonesian peatlands using soil, porewater, and gas flux measurements
@@ -43,17 +48,19 @@ toc-depth: 2
 - Preparing figures, written analyses, and draft manuscripts for scientific publication
 :::
 
-::: {.cv-entry}
+::: cv-entry
 ### Research Assistant {.cv-role}
+
 [Stanford School of Engineering · Winter 2024 – Spring 2024]{.cv-meta}
 
-- Developed spatial datasets for a study on tap water distrust in marginalised communities
+- Developed spatial datasets for a study on tap water distrust in marginalized communities
 - Conducted multilingual participant onboarding and community-engaged research
 - Performed data cleaning, QA/QC, and documentation
 :::
 
-::: {.cv-entry}
+::: cv-entry
 ### Environmental Justice & Communications Intern {.cv-role}
+
 [Nuestra Casa · Fall 2022 – Spring 2023]{.cv-meta}
 
 - Developed environmental justice–focused media using GIS, academic research, and expert interviews
@@ -63,8 +70,9 @@ toc-depth: 2
 
 ## Teaching
 
-::: {.cv-entry}
+::: cv-entry
 ### Advanced GIS {.cv-role}
+
 [Teaching Assistant · Stanford University · Winter 2025, Winter 2026]{.cv-meta}
 
 - Led computer lab instruction and supported advanced spatial analysis projects
@@ -73,25 +81,28 @@ toc-depth: 2
 - Held office hours and provided technical support
 :::
 
-::: {.cv-entry}
+::: cv-entry
 ### Mitigating Climate Change through Soil Management {.cv-role}
+
 [Teaching Assistant · Winter 2025]{.cv-meta}
 
 - Designed and wrote homework assignments aligned with course learning objectives
-- Graded coursework and provided individualised feedback
+- Graded coursework and provided individualized feedback
 - Coordinated and supported field-based instructional activities and field trips
 :::
 
-::: {.cv-entry}
+::: cv-entry
 ### Introduction to GIS {.cv-role}
+
 [Teaching Assistant · Fall 2024]{.cv-meta}
 
 - Assisted students in a computer lab setting with spatial analysis workflows
 - Held office hours and supported project development
 :::
 
-::: {.cv-entry}
+::: cv-entry
 ### Understanding Energy {.cv-role}
+
 [Teaching Assistant · Summer 2024]{.cv-meta}
 
 - Authored homework assignments and exam questions
@@ -102,14 +113,11 @@ toc-depth: 2
 
 ## Publications & presentations
 
-One peer-reviewed paper in *Limnology and Oceanography Letters*, two manuscripts in
-preparation (one as first author), and three conference presentations including two
-AGU Fall Meeting posters. Full list on the [Research](research.qmd#publications) page.
+One peer-reviewed paper in *Limnology and Oceanography Letters*, two manuscripts in preparation (one as first author), and three conference presentations including two AGU Fall Meeting posters. Full list on the [Research](research.qmd#publications) page.
 
 ## Field & laboratory methods
 
-::: {.grid .methods-grid}
-
+:::::: {.grid .methods-grid}
 ::: {.g-col-12 .g-col-md-4}
 ### Field
 
@@ -117,7 +125,7 @@ AGU Fall Meeting posters. Full list on the [Research](research.qmd#publications)
 - Porewater sampling
 - LI-COR gas flux measurements
 - Water level logger deployment
-- Site characterisation and assessment
+- Site characterization and assessment
 :::
 
 ::: {.g-col-12 .g-col-md-4}
@@ -126,7 +134,7 @@ AGU Fall Meeting posters. Full list on the [Research](research.qmd#publications)
 - Loss on ignition (LOI)
 - Picarro isotope analysis
 - Dissolved organic carbon (DOC) analysis
-- Elemental analyser operation
+- Elemental analyzer operation
 - Mass spectrophotometer
 :::
 
@@ -136,11 +144,10 @@ AGU Fall Meeting posters. Full list on the [Research](research.qmd#publications)
 - ArcGIS Pro
 - Google Earth Engine
 - ArcPy automation
-- R — spatial analysis, statistics, visualisation
+- R — spatial analysis, statistics, visualization
 - InSAR, Landsat, and multi-sensor satellite datasets
 :::
-
-:::
+::::::
 
 ## Honors & awards
 
@@ -152,12 +159,10 @@ AGU Fall Meeting posters. Full list on the [Research](research.qmd#publications)
 
 ## Certifications & languages
 
-| | |
-|---|---|
+|  |  |
+|------------------------------------|------------------------------------|
 | **Certifications** | Wilderness First Responder, Sierra Rescue (valid through December 2028) · CPR and First Aid (valid through December 2027) |
 | **Languages** | English (native) · Spanish (proficient) · American Sign Language (basic) |
-
-: {tbl-colwidths="[22,78]"}
 
 ## References
 

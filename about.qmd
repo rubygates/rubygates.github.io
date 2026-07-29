@@ -4,39 +4,16 @@ title-block-banner: images/banner-3.jpg
 title-block-banner-color: white
 ---
 
-I came to peatlands sideways. I studied Earth Systems at Stanford with a minor in
-Anthropology, which meant spending as much time on how people understand
-environmental change as on the change itself — and doing research across three
-different departments before settling into a biogeochemistry lab, where I've now
-spent more than two years.
+I came to peatlands sideways. I studied Earth Systems at Stanford with a minor in Anthropology, which meant spending as much time on how people understand environmental change as on the change itself — and doing research across three different departments before settling into a biogeochemistry lab, where I've now spent more than two years.
 
-That combination still describes my work. I'm most interested in the places where
-a carbon measurement and a land-use decision meet: a drainage canal in a converted
-peatland, a shrimp pond where mangrove forest used to be, a tap that people
-don't trust. The measurement matters, and so does the question of who it's for.
+That combination still describes my work. I'm most interested in the places where a carbon measurement and a land-use decisions meet: stakeholder decision making, local influences, and how science drives policy and vice versa. The measurement matters, and so does the question of who it's for.
 
-Before graduate school I worked at Nuestra Casa on environmental justice
-communications, building GIS-based media and translating scientific findings for
-English- and Spanish-speaking community members. I also completed the Notation in
-Science Communication through Stanford's Program in Writing and Rhetoric. Being
-able to explain this work to someone outside it isn't a side skill — it's most of
-the job.
+During undergrad I worked at Nuestra Casa on environmental justice communications, building GIS-based media and translating scientific findings for English- and Spanish-speaking community members. I also completed the Notation in Science Communication through Stanford's Program in Writing and Rhetoric. Being able to explain scientific work to someone outside it isn't a side skill — it's a key step in getting a project to fruition.
 
-Outside the lab I captained Stanford's women's ultimate frisbee team at the
-national level, spent a term studying in Santiago, Chile, and keep a Wilderness
-First Responder certification current, which is more useful for peatland fieldwork
-than you might hope.
-
-## This site
-
-Built with [Quarto](https://quarto.org) and written in R. The source is plain text,
-so the whole site rebuilds from a single command.
+Outside the lab I captained Stanford's women's ultimate frisbee team at the national level, spent a term studying in Santiago, Chile, and keep a Wilderness First Responder certification current, which is more useful for fieldwork than you might hope.
 
 ## Get in touch
 
-The fastest way to reach me is [email](mailto:ruby.gates@icloud.com). I'm also on
-[LinkedIn](https://www.linkedin.com/in/rubygates/).
+The fastest way to reach me is [email](mailto:ruby.gates@icloud.com). I'm also on [LinkedIn](https://www.linkedin.com/in/rubygates/).
 
-I'm glad to hear from students working on spatial analysis projects, researchers
-interested in peatland or mangrove collaboration, and anyone working on making
-this science more accessible.
+I'm eager to hear from students working on spatial analysis projects, researchers interested in land use dynamics, and anyone working on making science more accessible.
