@@ -84,7 +84,7 @@ Indonesia produces 58% of the world's palm oil. Nigeria held 40% of the market t
 We mapped carbon storage against oil palm production for both countries — combining FAO soil organic carbon, Global Forest Watch carbon removal, and SPAM production data in ArcGIS, with statistics in R — to get carbon lost per unit of palm oil produced. The output is a like-for-like comparison of what expansion actually costs in each place.
 
 ::: proj-figure
-![Poster title banner: Carbon Trade-Offs of Oil Palm Expansion](images/projects/oil-palm.jpg){fig-alt="Poster title banner: Carbon Trade-Offs of Oil Palm Expansion"}
+![Image of an Oil Palm plantation](images/projects/oil-palm.jpg){fig-alt="Poster title banner: Carbon Trade-Offs of Oil Palm Expansion"}
 :::
 
 [ArcGIS]{.tag} [R]{.tag} [Soil carbon]{.tag} [Land-use change]{.tag}
@@ -116,7 +116,7 @@ A mapping portfolio focused on Barrio Logan and San Diego County, covering CalEn
 The framing that stuck with me: siting decisions for giga-scale renewables land on specific communities, and the map you draw determines which ones.
 
 ::: proj-figure
-![Map of environmental health risk in Barrio Logan compared to San Diego County](images/projects/renewables.jpg){fig-alt="Map of environmental health risk in Barrio Logan compared to San Diego County"}
+![Image of rooftop solar](images/projects/renewables.jpg){fig-alt="Map of environmental health risk in Barrio Logan compared to San Diego County"}
 :::
 
 [ArcGIS Pro]{.tag} [CalEnviroScreen]{.tag} [Energy justice]{.tag}
@@ -152,7 +152,7 @@ Forest fires have grown in size and severity over the past two decades, but the 
 [Fire ecology]{.tag} [Palaeoclimate]{.tag} [Indigenous stewardship]{.tag}
 
 ::: proj-figure
-![Cultural burning title banner](images/projects/cultural-burning.jpg){fig-alt="Cultural burning title banner"}
+![Image of a cultural or perscribed burn](images/projects/cultural-burning.jpg){fig-alt="Cultural burning title banner"}
 :::
 
 [Vignette [· 11pp · 2.8MB]{.dl-meta}](projects/cultural-burning.pdf){.dl .dl-slides}
@@ -168,7 +168,7 @@ An examination of what prevents Klamath River Indigenous communities from access
 Native foods aren't only nutrition here. Fishing, hunting, gathering, basket weaving, medicinal practice, and ceremony are bound up in access to them, so losing that access means losing cultural practice.
 
 ::: proj-figure
-![Klamath River project figure](images/projects/klamath.jpg){fig-alt="Klamath River project figure"}
+![The Klamath River](images/projects/klamath.jpg){fig-alt="Klamath River project figure"}
 :::
 
 [Environmental justice]{.tag} [Indigenous rights]{.tag} [Water policy]{.tag}
@@ -182,7 +182,7 @@ Native foods aren't only nutrition here. Fishing, hunting, gathering, basket wea
 Pie Ranch works to cultivate a just food system from seed to table through food education, farmer pathways, and regional partnerships. We worked with them on soil health and carbon sequestration — what their management practices were doing to soil carbon, and what would improve it.
 
 ::: proj-figure
-![Pie Ranch soil management figure](images/projects/pie-ranch.jpg){fig-alt="Pie Ranch soil management figure"}
+![Pie Ranch soil management study](images/projects/pie-ranch.jpg){fig-alt="Pie Ranch soil management figure"}
 :::
 
 [Soil science]{.tag} [Carbon sequestration]{.tag} [Agriculture]{.tag}
@@ -198,7 +198,7 @@ Pie Ranch works to cultivate a just food system from seed to table through food 
 Written during my term in Santiago, Chile. A comparison of the energy mixes of the world's two largest energy consumers, and a companion essay on how two economies of that scale are positioned to respond to climate change.
 
 ::: proj-figure
-![Energy infrastructure](images/projects/us-china-energy.jpg){fig-alt="Energy infrastructure"}
+![Wind enrgy in China](images/projects/us-china-energy.jpg){fig-alt="Energy infrastructure"}
 :::
 
 [Energy policy]{.tag} [Comparative analysis]{.tag}
@@ -212,7 +212,7 @@ Written during my term in Santiago, Chile. A comparison of the energy mixes of t
 An archaeological read on the materiality of digital data — where "the cloud" physically is, what data storage facilities do to the places that host them, and how that compares to the material remains archaeology usually works from. A different use of the anthropology minor.
 
 ::: proj-figure
-![Data centre infrastructure](images/projects/the-cloud.jpg){fig-alt="Data centre infrastructure"}
+![A data center](images/projects/the-cloud.jpg){fig-alt="Data centre infrastructure"}
 :::
 
 [Archaeology]{.tag} [Materiality]{.tag} [Infrastructure]{.tag}
