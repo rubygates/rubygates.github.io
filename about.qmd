@@ -1,6 +1,6 @@
 ---
 title: "About"
-title-block-banner: images/banner-2.jpg
+title-block-banner: images/banner-3.jpg
 title-block-banner-color: white
 ---
 
