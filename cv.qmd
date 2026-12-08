@@ -43,7 +43,8 @@ toc-depth: 2
 [Hoyt Lab · Stanford Doerr School of Sustainability · January 2024 – present]{.cv-meta}
 
 - Processing ALOS InSAR time series with Landsat in MATLAB and R to quantify peatland subsidence and land-use change across Southeast Asia (first-author manuscript)
-- Collecting soil, porewater, and greenhouse gas flux measurements during field campaigns in Indonesia and Costa Rica, with georeferenced sampling
+- Collecting soil, porewater, and greenhouse gas flux measurements during field campaigns in Costa Rica, with georeferenced sampling
+- Processing and analyzing field data collected by partner institutions in Indonesia
 - Designing and prototyping low-cost greenhouse gas sensors (3D printing, Arduino), refined through lab and field testing
 - Integrating field, laboratory, and remote sensing datasets to assess spatiotemporal carbon dynamics in tropical wetlands
 - Preparing publication-quality maps, figures, and draft manuscripts for peer-reviewed journals
