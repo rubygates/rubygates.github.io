@@ -211,7 +211,7 @@ The accompanying memo recommends Santa Clara implement a parcel tax anyway, with
 
 Forest fires have grown in size and severity over the past two decades, but the paleo record complicates the obvious reading: current biomass burning rates aren't historically unusual so much as *out of equilibrium* with the current climate, following a twentieth-century fire deficit and the biomass build-up that came with it. This vignette argues for cultural burning — Indigenous fire stewardship — as a response that addresses the build-up rather than only the ignition.
 
-[Fire ecology]{.tag} [Palaeoclimate]{.tag} [Indigenous stewardship]{.tag}
+[Fire ecology]{.tag} [Paleoclimate]{.tag} [Indigenous stewardship]{.tag}
 
 ::: proj-figure
 ![Image of a cultural or perscribed burn](images/projects/cultural-burning.jpg){fig-alt="Cultural burning title banner"}
@@ -274,7 +274,7 @@ Written during my term in Santiago, Chile. A comparison of the energy mixes of t
 An archaeological read on the materiality of digital data — where "the cloud" physically is, what data storage facilities do to the places that host them, and how that compares to the material remains archaeology usually works from. A different use of the anthropology minor.
 
 ::: proj-figure
-![A data center](images/projects/the-cloud.jpg){fig-alt="Data centre infrastructure"}
+![A data center](images/projects/the-cloud.jpg){fig-alt="Data center infrastructure"}
 :::
 
 [Archaeology]{.tag} [Materiality]{.tag} [Infrastructure]{.tag}

@@ -7,9 +7,11 @@ toc: true
 toc-depth: 2
 ---
 
-A lot of environmental questions look different at scale. A soil carbon measurement can be precise at a single point and misleading across a landscape; a satellite image can cover the landscape but miss what’s happening beneath the surface. I am seeking to expand my research at that seam — pairing field and lab measurements with satellite remote sensing to say something reliable at both scales.
+A lot of environmental questions look different at scale. A soil carbon measurement can be precise at a single point and misleading across a landscape; a satellite image can cover the landscape but miss what’s happening beneath the surface. The seam between those two is where I want to keep working — pairing field and lab measurements with satellite remote sensing to say something that holds at both scales.
 
-Most of my current work is in Indonesian peatlands, with collaborative projects on lowland peatlands in Costa Rica and in other soil carbon projects. Peatlands hold roughly a fifth of the world’s soil carbon in about three percent of its land area; when they’re drained, that carbon starts moving. My work asks how much, through which pathways, and how far a measurement at one site can be trusted to describe the landscape around it.
+Most of my current work is in Indonesian peatlands, with collaborative projects on lowland peatlands in Costa Rica and other soil carbon systems. Peatlands hold roughly a fifth of the world’s soil carbon in about three percent of its land area; when they’re drained, that carbon starts moving. My work asks how much, through which pathways, and how far a measurement at one site can be trusted to describe the landscape around it.
+
+Remote sensing is where I’ve had the most fun with that question. I taught myself InSAR processing for my thesis — integrating L-band interferograms with Landsat time series — because it lets you interrogate variability directly instead of assuming a handful of plots speak for a whole landscape. A good map starts long before I open ArcGIS Pro, and most of the work is in the acquisition, the cleaning, and the QA/QC that decides whether the result is worth trusting.
 
 ## Peatland subsidence from space
 

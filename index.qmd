@@ -17,19 +17,23 @@ about:
       href: https://www.linkedin.com/in/rubygates/
 ---
 
-I’m a researcher at the Stanford Doerr School of Sustainability. I work on carbon and land-use change — how landscapes store carbon, what happens when we transform them, and how remote sensing lets us track those changes at scale.
+I’m a researcher at the Stanford Doerr School of Sustainability, working on carbon and land-use change — how landscapes store carbon, what happens when we transform them, and how satellites let us track that at scale.
 
-My current research is mostly in tropical wetlands, but the skills travel. I pair field and lab measurements with satellite data to get answers that hold across landscapes, not just at individual sites. I’ve also worked on groundwater recharge in California, wildfire policy, renewable energy siting, and community-engaged environmental justice — and I like moving between them.
+Mostly, I like figuring things out. When equipment fails in the field or a dataset doesn’t add up, I want to trace it back to the source and fix the process rather than patch the number. GIS and remote sensing are where that instinct found a home. I taught myself InSAR processing for my thesis, and there’s still a particular satisfaction in pulling apart a satellite record and finding something in it that nobody had measured from the ground.
 
-I hold an M.S. in Civil & Environmental Engineering (Atmosphere and Energy Systems) and a B.S. in Earth Systems, both from Stanford. Alongside research I teach GIS and climate courses, and I care about making this science accessible outside the field.
+I’ve stayed deliberately broad — tropical peatlands, groundwater recharge in California’s Central Valley, wildfire policy, renewable energy siting, community-engaged environmental justice. Carbon dynamics, engineering, spatial analysis: I like moving between them, and I like that each one makes me learn a new system from scratch.
+
+Some of my favorite moments at Stanford happened in a GIS computer lab, watching a student who walked in frustrated by ArcGIS Pro walk out excited about what a map could do. I teach and mentor wherever I can, and I’m just as interested in the other side of it. I’m early in my career, the tools keep changing, and the people I learn from are the best part of the job.
+
+I hold an M.S. in Civil & Environmental Engineering (Atmosphere and Energy Systems) and a B.S. in Earth Systems, both from Stanford.
 
 ## Interests
 
 - Carbon dynamics and land-use change
-- Remote sensing and spatial analysis
-- Low-cost sensor design for environmental measurement
-- Applied environmental science across ecosystems
-- Community-engaged research and science communication
+- GIS, remote sensing, and spatial time series
+- Field instrumentation and low-cost sensor design
+- Collaborative, cross-disciplinary problem solving
+- Teaching, mentorship, and science communication
 
 ## Recent
 
