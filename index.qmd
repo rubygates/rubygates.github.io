@@ -21,12 +21,13 @@ I’m a researcher at the Stanford Doerr School of Sustainability. I work on car
 
 My current research is mostly in tropical wetlands, but the skills travel. I pair field and lab measurements with satellite data to get answers that hold across landscapes, not just at individual sites. I’ve also worked on groundwater recharge in California, wildfire policy, renewable energy siting, and community-engaged environmental justice — and I like moving between them.
 
-I hold an M.S. in Civil & Environmental Engineering and a B.S. in Earth Systems, both from Stanford. Alongside research I teach GIS and climate courses, and I care about making this science accessible outside the field.
+I hold an M.S. in Civil & Environmental Engineering (Atmosphere and Energy Systems) and a B.S. in Earth Systems, both from Stanford. Alongside research I teach GIS and climate courses, and I care about making this science accessible outside the field. Based in Seattle, Washington.
 
 ## Interests
 
 - Carbon dynamics and land-use change
 - Remote sensing and spatial analysis
+- Low-cost sensor design for environmental measurement
 - Applied environmental science across ecosystems
 - Community-engaged research and science communication
 
@@ -34,7 +35,7 @@ I hold an M.S. in Civil & Environmental Engineering and a B.S. in Earth Systems,
 
 - **2026** — first author paper in progress
 - **2026** — Canal methane paper (co-author) out in *Limnology and Oceanography Letters* ([DOI](https://doi.org/10.1002/lol2.70150))
-- **2026** — Graduated my M.S. in Civil and Environmental Engineering, Stanford Doerr School of Sustainability and School of Engineering
+- **2026** — Graduated my M.S. in Civil and Environmental Engineering (Atmosphere and Energy Systems), Stanford Doerr School of Sustainability and School of Engineering
 - **2026** — Teaching Advanced GIS at Stanford for the second year
 - **2025** — First-author poster on peatland subsidence, AGU Fall Meeting
 - **2024** — B.S. in Earth Systems with Dean's Award, Stanford Doerr School of Sustainability

@@ -53,6 +53,22 @@ Lowland tropical peatlands outside Southeast Asia are comparatively understudied
 
 [DOC]{.tag} [Water chemistry]{.tag}
 
+## Low-cost greenhouse gas sensors
+
+*Instrument development · Hoyt Lab*
+
+Flux measurements are limited by what you can afford to deploy. Commercial gas
+analyzers are accurate and expensive, which in practice means few of them, at few
+sites, for short windows — exactly the sampling density that makes landscape-scale
+estimates shaky.
+
+I design and prototype low-cost greenhouse gas sensors using 3D printing and
+Arduino, refined through iterative lab and field testing. The aim is instruments
+cheap enough to deploy densely and robust enough to survive a tropical peatland,
+so that spatial variability can be measured rather than assumed.
+
+[Sensor design]{.tag} [3D printing]{.tag} [Arduino]{.tag} [Field testing]{.tag}
+
 ## Methods
 
 :::::: {.grid .methods-grid}
@@ -60,30 +76,31 @@ Lowland tropical peatlands outside Southeast Asia are comparatively understudied
 ### Field
 
 - Soil coring
-- Porewater sampling
-- LI-COR gas flux measurements
+- Water and porewater sampling
+- Gas flux measurements
 - Water level logger deployment
 - Site characterization and assessment
+- Sample preparation, storage, and transport
 :::
 
 ::: {.g-col-12 .g-col-md-4}
 ### Laboratory
 
 - Loss on ignition (LOI)
-- Picarro isotope analysis
-- Dissolved organic carbon (DOC)
+- Isotope analysis
+- Dissolved carbon analysis
 - Elemental analyzer operation
-- Mass spectrophotometry
+- Mass spectrometry
+- 3D printing and sensor prototyping
 :::
 
 ::: {.g-col-12 .g-col-md-4}
 ### Spatial & computational
 
-- ArcGIS Pro
-- Google Earth Engine
-- ArcPy automation
-- R — spatial analysis, statistics, visualization
-- InSAR, Landsat, multi-sensor datasets
+- **GIS** — ArcGIS Pro, ArcGIS Online, QGIS, Field Maps
+- **Programming** — Python (ArcPy), R, MATLAB
+- **Remote sensing** — Google Earth Engine; InSAR (ALOS), Sentinel-1/2, Landsat, SMAP, GRACE
+- **Data practices** — geodatabases, projections, metadata, QA/QC, Git and GitHub
 :::
 ::::::
 

@@ -1,6 +1,6 @@
 ---
 title: "CV"
-subtitle: "Civil and Environmental Engineering M.S., Earth Systems B.S., Soil Carbon Research Assistant" 
+subtitle: "M.S. Civil & Environmental Engineering · B.S. Earth Systems · Research Assistant, Hoyt Lab"
 toc: true
 toc-depth: 2
 ---
@@ -19,15 +19,15 @@ toc-depth: 2
 ::: cv-entry
 ### M.S., Civil & Environmental Engineering {.cv-role}
 
-[Stanford University · Department of Civil & Environmental Engineering]{.cv-meta}
+[Atmosphere and Energy Systems · Stanford University · June 2026]{.cv-meta}
 :::
 
 ::: cv-entry
 ### B.S., Earth Systems — Minor in Anthropology {.cv-role}
 
-[Stanford University · Doerr School of Sustainability]{.cv-meta}
+[Stanford University · Doerr School of Sustainability · June 2024]{.cv-meta}
 
-- Research across three departments; 2.5+ years in a biogeochemistry laboratory
+- Research across three Stanford departments; 3 years in a biogeochemistry laboratory
 - Notation in Science Communication (NSC), Program in Writing and Rhetoric
 - Member, Scope 3 Emissions Working Group
 - International studies program, Santiago, Chile
@@ -40,18 +40,19 @@ toc-depth: 2
 ::: cv-entry
 ### Research Assistant {.cv-role}
 
-[Stanford Doerr School of Sustainability · Winter 2024 – present]{.cv-meta}
+[Hoyt Lab · Stanford Doerr School of Sustainability · January 2024 – present]{.cv-meta}
 
-- Quantifying carbon emissions from Indonesian peatlands using soil, porewater, and gas flux measurements
-- Conducting spatial analysis of land-use gradients and land-use change impacts on carbon–climate feedbacks
-- Integrating field, laboratory, and remote sensing datasets to assess spatiotemporal carbon dynamics
-- Preparing figures, written analyses, and draft manuscripts for scientific publication
+- Processing ALOS InSAR time series with Landsat in MATLAB and R to quantify peatland subsidence and land-use change across Southeast Asia (first-author manuscript)
+- Collecting soil, porewater, and greenhouse gas flux measurements during field campaigns in Indonesia and Costa Rica, with georeferenced sampling
+- Designing and prototyping low-cost greenhouse gas sensors (3D printing, Arduino), refined through lab and field testing
+- Integrating field, laboratory, and remote sensing datasets to assess spatiotemporal carbon dynamics in tropical wetlands
+- Preparing publication-quality maps, figures, and draft manuscripts for peer-reviewed journals
 :::
 
 ::: cv-entry
 ### Research Assistant {.cv-role}
 
-[Stanford School of Engineering · Winter 2024 – Spring 2024]{.cv-meta}
+[Stanford School of Engineering · January 2024 – June 2024]{.cv-meta}
 
 - Developed spatial datasets for a study on tap water distrust in marginalized communities
 - Conducted multilingual participant onboarding and community-engaged research
@@ -61,9 +62,9 @@ toc-depth: 2
 ::: cv-entry
 ### Environmental Justice & Communications Intern {.cv-role}
 
-[Nuestra Casa · Fall 2022 – Spring 2023]{.cv-meta}
+[Nuestra Casa · East Palo Alto · September 2022 – June 2023]{.cv-meta}
 
-- Developed environmental justice–focused media using GIS, academic research, and expert interviews
+- Developed environmental justice–focused media using GIS, literature reviews, and expert interviews
 - Translated scientific findings for English- and Spanish-speaking community members
 - Increased community engagement through accessible science communication
 :::
@@ -73,42 +74,40 @@ toc-depth: 2
 ::: cv-entry
 ### Advanced GIS {.cv-role}
 
-[Teaching Assistant · Stanford University · Winter 2025, Winter 2026]{.cv-meta}
+[Teaching Assistant · Stanford University · January–March 2025; January–March 2026]{.cv-meta}
 
-- Led computer lab instruction and supported advanced spatial analysis projects
-- Mentored students on required GIS course projects
-- Authored original laboratory exercises used in both offerings of the course
-- Held office hours and provided technical support
+- Authored original lab exercises on vegetation indices, change detection, and spatial analysis, adopted in both course offerings
+- Led weekly computer labs for ~90 students in ArcGIS Pro and mentored independent spatial analysis projects
+- Provided office hours and one-on-one technical troubleshooting
 :::
 
 ::: cv-entry
 ### Mitigating Climate Change through Soil Management {.cv-role}
 
-[Teaching Assistant · Winter 2025]{.cv-meta}
+[Teaching Assistant · January–March 2025]{.cv-meta}
 
 - Designed and wrote homework assignments aligned with course learning objectives
-- Graded coursework and provided individualized feedback
-- Coordinated and supported field-based instructional activities and field trips
+- Graded coursework and provided individualized written feedback
+- Coordinated field-based instruction and field trips
 :::
 
 ::: cv-entry
 ### Introduction to GIS {.cv-role}
 
-[Teaching Assistant · Fall 2024]{.cv-meta}
+[Teaching Assistant · September–December 2024]{.cv-meta}
 
-- Assisted students in a computer lab setting with spatial analysis workflows
-- Held office hours and supported project development
+- Led weekly computer labs for ~60 students on foundational spatial analysis workflows, including projections, geodatabases, and geoprocessing
+- Held office hours and supported development of student course projects
 :::
 
 ::: cv-entry
 ### Understanding Energy {.cv-role}
 
-[Teaching Assistant · Summer 2024]{.cv-meta}
+[Teaching Assistant · June–August 2024]{.cv-meta}
 
-- Authored homework assignments and exam questions
-- Graded assignments and exams
+- Authored homework assignments and exam questions; graded assignments and exams
 - Held office hours and supported student learning
-- Assisted with exam administration and field trip logistics
+- Coordinated exam administration and field trip logistics
 :::
 
 ## Publications & presentations
@@ -122,30 +121,31 @@ One peer-reviewed paper in *Limnology and Oceanography Letters*, two manuscripts
 ### Field
 
 - Soil coring
-- Porewater sampling
-- LI-COR gas flux measurements
+- Water and porewater sampling
+- Gas flux measurements
 - Water level logger deployment
 - Site characterization and assessment
+- Sample preparation, storage, and transport
 :::
 
 ::: {.g-col-12 .g-col-md-4}
 ### Laboratory
 
 - Loss on ignition (LOI)
-- Picarro isotope analysis
-- Dissolved organic carbon (DOC) analysis
+- Isotope analysis
+- Dissolved carbon analysis
 - Elemental analyzer operation
-- Mass spectrophotometer
+- Mass spectrometry
+- 3D printing and sensor prototyping
 :::
 
 ::: {.g-col-12 .g-col-md-4}
 ### Spatial & computational
 
-- ArcGIS Pro
-- Google Earth Engine
-- ArcPy automation
-- R — spatial analysis, statistics, visualization
-- InSAR, Landsat, and multi-sensor satellite datasets
+- **GIS** — ArcGIS Pro, ArcGIS Online, QGIS, Field Maps
+- **Programming** — Python (ArcPy), R, MATLAB
+- **Remote sensing** — Google Earth Engine; InSAR (ALOS), Sentinel-1/2, Landsat, SMAP, GRACE
+- **Data practices** — geodatabases, projections and coordinate systems, metadata, QA/QC, Git and GitHub
 :::
 ::::::
 
@@ -155,7 +155,7 @@ One peer-reviewed paper in *Limnology and Oceanography Letters*, two manuscripts
 - Reese Rollins Community Scholarship recipient
 - Valedictorian, Ridgeview High School
 - Student Body President
-- 1st Place, Broadcast Journalism — State Future Business Leaders Competition
+- 1st Place, Broadcast Journalism — Oregon, Future Business Leaders of America
 
 ## Certifications & languages
 
