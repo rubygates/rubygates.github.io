@@ -1,6 +1,6 @@
 /* ---------------------------------------------------------------
    Ruby Gates — site styles
-   Colours and fonts come from _brand.yml; this file is for layout
+   Colors and fonts come from _brand.yml; this file is for layout
    and the bits Bootstrap doesn't cover.
    --------------------------------------------------------------- */
 
@@ -45,7 +45,7 @@ main li {
 }
 
 /* ...but not the paragraphs Quarto wraps around images, or the figure gets
-   squeezed to the text measure and sits off-centre under its caption. */
+   squeezed to the text measure and sits off-center under its caption. */
 main figure p,
 main .quarto-figure p,
 main .proj-figure p,
@@ -258,6 +258,30 @@ main .cell-output-display p {
   font-size: 0.93rem;
 }
 
+/* Whole card jumps to its description further down the page. .stretched-link
+   expands the anchor over the card, so the cursor and click target cover it. */
+.project-grid .card {
+  cursor: pointer;
+}
+
+.project-grid .card-jump {
+  display: inline-block;
+  margin-top: 0.15rem;
+  color: var(--rg-deepsky);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.project-grid .card:hover .card-jump {
+  text-decoration: underline;
+}
+
+/* Keep the jump target clear of the fixed navbar when the page scrolls. */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
 /* --- Download links ------------------------------------------------ */
 
 /* Chip-style links to project files. The icon is an inline SVG data URI so
@@ -312,7 +336,7 @@ main .cell-output-display p {
   background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2338648A' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='2.5' width='12' height='11' rx='1'/%3E%3Ccircle cx='5.7' cy='6.2' r='1.1'/%3E%3Cpath d='M2.4 11.3l3.3-3 2.6 2.3 2.2-1.9 3.1 2.7'/%3E%3C/svg%3E");
 }
 
-/* Small grey size/page hint inside a chip. */
+/* Small gray size/page hint inside a chip. */
 .dl .dl-meta {
   color: var(--rg-slate);
   font-size: 0.82em;
@@ -339,7 +363,7 @@ figcaption,
 }
 
 /* max-width/max-height with auto sizing keeps portrait images from being
-   letterboxed inside a full-width box — they simply centre instead. */
+   letterboxed inside a full-width box — they simply center instead. */
 .proj-figure img {
   display: block;
   width: auto;

@@ -16,6 +16,8 @@ A mix of things I’ve worked on across my degrees. Spatial analysis, groundwate
 Testing whether microwave remote sensing can distinguish land use in Southeast Asian peatlands where cloud cover defeats optical sensors.
 
 [Remote sensing]{.tag} [Peatlands]{.tag}
+
+[Read more →](#vegetation-optical-depth-to-distinguish-land-use-in-southeast-asian-peatlands){.card-jump .stretched-link}
 :::
 ::::
 :::::
@@ -28,6 +30,8 @@ Testing whether microwave remote sensing can distinguish land use in Southeast A
 Assessing recharge potential across a 3,095 km² subbasin using airborne electromagnetic data to map the subsurface.
 
 [Geophysics]{.tag} [AEM]{.tag} [Groundwater]{.tag}
+
+[Read more →](#recharge-potential-in-the-eastern-san-joaquin-basin){.card-jump .stretched-link}
 :::
 ::::
 :::::
@@ -40,6 +44,8 @@ Assessing recharge potential across a 3,095 km² subbasin using airborne electro
 A mapping portfolio on giga-scale renewables and transmission, centered on Barrio Logan and San Diego County.
 
 [GIS]{.tag} [Energy justice]{.tag}
+
+[Read more →](#spatial-planning-for-giga-scale-renewables-and-transmission){.card-jump .stretched-link}
 :::
 ::::
 :::::
@@ -52,6 +58,8 @@ A mapping portfolio on giga-scale renewables and transmission, centered on Barri
 How funding structure shapes wildfire mitigation, comparing Marin and Santa Clara counties — with a policy memo recommending a parcel tax.
 
 [Policy]{.tag} [Wildfire]{.tag}
+
+[Read more →](#funding-models-for-governing-wildfire-resilience){.card-jump .stretched-link}
 :::
 ::::
 :::::
@@ -64,6 +72,8 @@ How funding structure shapes wildfire mitigation, comparing Marin and Santa Clar
 Four states, four approaches to coastal carbon accounting, and no shared picture — a proposed West Coast MOU to harmonize them.
 
 [Blue carbon]{.tag} [Coastal policy]{.tag}
+
+[Read more →](#a-u.s.-pacific-blue-carbon-coordination-framework){.card-jump .stretched-link}
 :::
 ::::
 :::::
@@ -76,6 +86,8 @@ Four states, four approaches to coastal carbon accounting, and no shared picture
 What dams, land management, and policy have done to Indigenous access to native foods along the Klamath.
 
 [Environmental justice]{.tag} [Indigenous rights]{.tag}
+
+[Read more →](#access-to-native-foods-for-klamath-river-indigenous-communities){.card-jump .stretched-link}
 :::
 ::::
 :::::
@@ -175,8 +187,8 @@ states, compared their planning vehicles, statutory targets, lead agencies,
 inventory coverage, funding mechanisms, and tribal co-management arrangements side
 by side, and proposed a five-phase West Coast memorandum of understanding — NOAA
 convening the existing Pacific Northwest Blue Carbon Working Group, with seats for
-Alaska and tribal nations, harmonised accounting standards, defined protection,
-restoration, commercial and tribal zones, and state policy windows synchronised to
+Alaska and tribal nations, harmonized accounting standards, defined protection,
+restoration, commercial and tribal zones, and state policy windows synchronized to
 a shared schedule.
 
 ::: proj-figure
@@ -193,7 +205,7 @@ a shared schedule.
 
 Marin and Santa Clara counties both face rising wildfire risk from climate change and wildland–urban interface development, and both have serious mitigation programs— but they fund them completely differently. Marin passed a parcel tax in 2020 with 70% voter approval, giving locally controlled multi-year funding. Santa Clara operates on conditional, donor-directed grants.
 
-We asked how that difference drives outcomes. The tax model offers stability and a larger consistent pool but carries electoral risk; the grant model is flexible but short-horizon and administratively decentralised. The complication is demographic: Marin is 70% white with 88% of homes in the WUI, Santa Clara far more heterogeneous with 39% — so Marin's model doesn't transplant cleanly.
+We asked how that difference drives outcomes. The tax model offers stability and a larger consistent pool but carries electoral risk; the grant model is flexible but short-horizon and administratively decentralized. The complication is demographic: Marin is 70% white with 88% of homes in the WUI, Santa Clara far more heterogeneous with 39% — so Marin's model doesn't transplant cleanly.
 
 The accompanying memo recommends Santa Clara implement a parcel tax anyway, with adaptations.
 
