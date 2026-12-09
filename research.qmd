@@ -7,17 +7,17 @@ toc: true
 toc-depth: 2
 ---
 
-A lot of environmental questions look different at scale. A soil carbon measurement can be precise at a single point and misleading across a landscape; a satellite image can cover the landscape but miss what’s happening beneath the surface. The seam between those two is where I want to keep working — pairing field and lab measurements with satellite remote sensing to say something that holds at both scales.
+Environmental questions often look different at scale. A soil carbon measurement can be precise at one point and misleading across a landscape, while a satellite image covers the landscape but misses what happens below the surface. I pair field and lab measurements with satellite remote sensing to produce results that hold at both scales.
 
-Most of my current work is in Indonesian peatlands, with collaborative projects on lowland peatlands in Costa Rica and other soil carbon systems. Peatlands hold roughly a fifth of the world’s soil carbon in about three percent of its land area; when they’re drained, that carbon starts moving. My work asks how much, through which pathways, and how far a measurement at one site can be trusted to describe the landscape around it.
+My current work focuses on Indonesian peatlands, with collaborative projects in Costa Rican peatlands and other soil carbon systems. Peatlands hold roughly a fifth of the world's soil carbon in about three percent of its land area. When they are drained, that carbon is released. My work asks how much, through which pathways, and how well a measurement at one site describes the landscape around it.
 
-Remote sensing is where I’ve had the most fun with that question. I taught myself InSAR processing for my thesis — integrating L-band interferograms with Landsat time series — because it lets you interrogate variability directly instead of assuming a handful of plots speak for a whole landscape. A good map starts long before I open ArcGIS Pro, and most of the work is in the acquisition, the cleaning, and the QA/QC that decides whether the result is worth trusting.
+Remote sensing lets me test that question directly. Working with a satellite processing collaborator, I analyze L-band InSAR time series alongside Landsat imagery to measure subsidence across entire landscapes instead of relying on a handful of plots. Much of the work happens before the map: acquiring, cleaning, and checking data so the results are worth trusting.
 
 ## Peatland subsidence from space
 
 *First author · manuscript in preparation*
 
-Drained peat compacts and oxidizes, and the ground surface drops. That subsidence is a useful proxy for carbon loss, but ground-based measurements are sparse and hard to scale. Here we use InSAR — interferometric synthetic aperture radar — to measure surface deformation across Southeast Asian peatlands at satellite scale, and to characterize how variable subsidence is acorss land-use classes.
+Drained peat compacts and oxidizes, and the ground surface sinks. Subsidence is a useful proxy for carbon loss, but ground measurements are sparse and hard to scale. This project uses InSAR (interferometric synthetic aperture radar) time series to measure surface deformation across peatlands in Sumatra and Borneo and to characterize how subsidence varies across land-use classes.
 
 [InSAR]{.tag} [Landsat]{.tag} [Remote sensing]{.tag} [GIS]{.tag}
 
@@ -25,11 +25,9 @@ Drained peat compacts and oxidizes, and the ground surface drops. That subsidenc
 
 *Published · Limnology and Oceanography Letters, 2026*
 
-Drainage canals are a key driver of peatland conversion, and further understanding thier emissions pathways is essential to proper scoping and reporting. This work constrains how canal methane emissions vary over time and identifies the pathways — diffusion, ebullition, degassing — that carry carbon out of the system.
+Drainage canals drive peatland conversion, and understanding their emissions pathways is essential for accurate carbon accounting. This work constrains how canal methane emissions vary over time and identifies the pathways (diffusion, ebullition, and degassing) that carry carbon out of the system.
 
-Fieldwork was carried out in Indonesia by partner institutions; I work with the resulting measurements. A related strand looks at how canal blocks, installed as a restoration measure, change the physical and chemical properties of canal water.
-
-My main contributions to this work came in the form of isotopic signature analyis.
+Partner institutions in Indonesia led the fieldwork, and I contributed to the sample analysis. Further work examines how canal blocks, installed for restoration, change the physical and chemical properties of canal water.
 
 [Field campaign]{.tag} [Gas flux]{.tag} [Water chemistry]{.tag} [Stable Isotopes]{.tag}
 
@@ -41,9 +39,7 @@ Read the paper: [Methane emissions from canals draining tropical peatlands](http
 
 *Manuscript in preparation*
 
-Converting mangrove forest to aquaculture ponds changes not only how much carbon the soil holds but what kind of carbon it is, and which microbial communities are there to process it.
-
-In this multi-site analysis I contributed through lab preparation of soil cores and carbon measurements.
+Converting mangrove forest to shrimp aquaculture ponds changes how much carbon the soil holds, what kind of carbon it is, and which microbial communities process it. For this multi-site analysis, I prepared soil cores and ran carbon measurements in the lab.
 
 [Soil carbon]{.tag} [Microbial ecology]{.tag}
 
@@ -51,7 +47,7 @@ In this multi-site analysis I contributed through lab preparation of soil cores 
 
 *Collaborative · presented at AGU 2025*
 
-Lowland tropical peatlands outside Southeast Asia are comparatively understudied. This collaboration characterizes how variable dissolved organic matter quality is across Costa Rican sites — a baseline question that has to be answered before anyone can say what degradation does to it.
+Lowland tropical peatlands outside Southeast Asia remain understudied. This collaboration characterizes how dissolved organic matter quality varies across Costa Rican sites, a baseline needed before measuring the effects of degradation.
 
 [DOC]{.tag} [Water chemistry]{.tag}
 
@@ -59,15 +55,9 @@ Lowland tropical peatlands outside Southeast Asia are comparatively understudied
 
 *Instrument development · Hoyt Lab*
 
-Flux measurements are limited by what you can afford to deploy. Commercial gas
-analyzers are accurate and expensive, which in practice means few of them, at few
-sites, for short windows — exactly the sampling density that makes landscape-scale
-estimates shaky.
+Commercial gas analyzers are accurate but expensive, which limits how many sites researchers can measure and for how long. That sparse sampling makes landscape-scale estimates uncertain.
 
-I design and prototype low-cost greenhouse gas sensors using 3D printing and
-Arduino, refined through iterative lab and field testing. The aim is instruments
-cheap enough to deploy densely and robust enough to survive a tropical peatland,
-so that spatial variability can be measured rather than assumed.
+I design and prototype low-cost greenhouse gas sensors using 3D printing and Arduino, refined through lab and field testing. The goal is instruments affordable enough to deploy widely and durable enough for tropical peatlands, so spatial variability can be measured instead of assumed.
 
 [Sensor design]{.tag} [3D printing]{.tag} [Arduino]{.tag} [Field testing]{.tag}
 

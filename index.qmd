@@ -1,6 +1,6 @@
 ---
 title: "Ruby Gates"
-subtitle: "Earth Science researcher working on carbon, land use, and spatial analysis across ecosystems."
+subtitle: "Earth scientist working on carbon, land-use change, and remote sensing."
 title-block-banner: images/banner-1.jpg
 title-block-banner-color: white
 about:
@@ -17,31 +17,22 @@ about:
       href: https://www.linkedin.com/in/rubygates/
 ---
 
-I’m a researcher at the Stanford Doerr School of Sustainability, working on carbon and land-use change — how landscapes store carbon, what happens when we transform them, and how satellites let us track that at scale.
+I am currently a researcher in Dr. Alison Hoyt's lab at the Stanford Doerr School of Sustainability. I study how landscapes store and release carbon, combining field measurements, laboratory analysis, and satellite remote sensing to track that change at scale.
 
-Mostly, I like figuring things out. When equipment fails in the field or a dataset doesn’t add up, I want to trace it back to the source and fix the process rather than patch the number. GIS and remote sensing are where that instinct found a home. I taught myself InSAR processing for my thesis, and there’s still a particular satisfaction in pulling apart a satellite record and finding something in it that nobody had measured from the ground.
+I hold an M.S. in Civil and Environmental Engineering (Atmosphere and Energy Systems) and a B.S. in Earth Systems from Stanford.
 
-I’ve stayed deliberately broad — tropical peatlands, groundwater recharge in California’s Central Valley, wildfire policy, renewable energy siting, community-engaged environmental justice. Carbon dynamics, engineering, spatial analysis: I like moving between them, and I like that each one makes me learn a new system from scratch.
+I am currently seeking my next role in environmental science, GIS, and remote sensing. Reach me at [ruby.gates@icloud.com](mailto:ruby.gates@icloud.com).
 
-Some of my favorite moments at Stanford happened in a GIS computer lab, watching a student who walked in frustrated by ArcGIS Pro walk out excited about what a map could do. I teach and mentor wherever I can, and I’m just as interested in the other side of it. I’m early in my career, the tools keep changing, and the people I learn from are the best part of the job.
+## Current work
 
-I hold an M.S. in Civil & Environmental Engineering (Atmosphere and Energy Systems) and a B.S. in Earth Systems, both from Stanford.
-
-**I'm currently looking for my next role** in environmental science, GIS, and remote sensing. If something here lines up with what your team is working on, I'd love to hear from you — [ruby.gates@icloud.com](mailto:ruby.gates@icloud.com).
+- Measuring peatland subsidence across Indonesia with InSAR time series (first-author manuscript in preparation)
+- Quantifying greenhouse gas emissions from tropical wetlands through soil, water, and gas flux measurements
+- Prototyping low-cost greenhouse gas sensors
 
 ## Interests
 
 - Carbon dynamics and land-use change
-- GIS, remote sensing, and spatial time series
-- Field instrumentation and low-cost sensor design
-- Collaborative, cross-disciplinary problem solving
+- Satellite time series and spatial analysis
+- Field instrumentation and sensor design
+- Climate policy and carbon accounting
 - Teaching, mentorship, and science communication
-
-## Recent
-
-- **2026** — first author paper in progress
-- **2026** — Canal methane paper (co-author) out in *Limnology and Oceanography Letters* ([DOI](https://doi.org/10.1002/lol2.70150))
-- **2026** — Graduated my M.S. in Civil and Environmental Engineering (Atmosphere and Energy Systems), Stanford Doerr School of Sustainability and School of Engineering
-- **2026** — Teaching Advanced GIS at Stanford for the second year
-- **2025** — First-author poster on peatland subsidence, AGU Fall Meeting
-- **2024** — B.S. in Earth Systems with Dean's Award, Stanford Doerr School of Sustainability
